@@ -4,6 +4,21 @@
 
 ## Summary
 
+**Base rate, SONIA and spreads**
+
+The Bank of England (BoE) sets the base rate. It is the interest rate for an
+overnight deposit at the BoE, and only a selected list of about 160 entities,
+mostly big banks, can use it.
+
+SONIA is the Sterling Overnight Index Average. Every day the BoE collects lots
+of transactions from all banks, takes the average of the overnight (O/N)
+deposit rates and publishes it as SONIA. SONIA is usually 1 or 2 bp below the
+base rate.
+
+A spread is the difference between the rate a bank gets (e.g. NatWest from
+the BoE) and the rate it pays to another institution. Spreads are measured in
+basis points: 1 bp = 0.01%.
+
 **Inflation and the real interest rate**
 
 CPI measures the price level of a basket of goods. Inflation is the
