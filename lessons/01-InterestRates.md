@@ -38,6 +38,16 @@ $$
 where $T$ is the length of the investment in years, e.g. $T=10/365$ for a
 10-day deposit.
 
+**Daily compounding**
+
+If we deposit money in the bank for one night at SONIA, then on the next day
+deposit the total amount again, and keep doing this for many days, the amount
+after $n$ days is
+
+$$
+P\left(1+\frac{\text{SONIA}}{365}\right)^n
+$$
+
 **Inflation and the real interest rate**
 
 CPI measures the price level of a basket of goods. Inflation is the
