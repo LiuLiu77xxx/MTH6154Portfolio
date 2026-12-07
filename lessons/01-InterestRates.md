@@ -88,6 +88,26 @@ $$
 This rate $r$ is called the continuous rate. It is not used in trading, it
 just makes the maths easier.
 
+**Instantaneous rate and the yield curve**
+
+$r(t)$ is a given function: the continuous interest rate valid in
+$(t, t+\delta t)$. If the rate changes over time, the amount at time $t$ is
+
+$$
+Pe^{\int_0^t r(s)\,ds}
+$$
+
+$\int_0^t r(s)\,ds$ is the area under $r$ from $0$ to $t$. Dividing by $t$
+gives the average of $r$:
+
+$$
+\bar r(t)=\frac{1}{t}\int_0^t r(s)\,ds
+$$
+
+So the amount is $Pe^{\bar r(t)\,t}$, and $\bar r(t)$ is the value of the
+yield curve at $t$. If we do this for every $t$ and connect all the points,
+we get the whole yield curve.
+
 **Inflation and the real interest rate**
 
 CPI measures the price level of a basket of goods. Inflation is the
