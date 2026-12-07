@@ -201,9 +201,68 @@ interest, and over one year B grows more than A. After 30 years B gives
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 1.1 (from Exercise Sheet 1)
 
-Question, then your solution.
+**Question.** Suppose you put £700 in a bank account with nominal interest
+rate 3%.
+
+(a) How much money will be in the account three years from now if the
+interest is compounded (i) annually, (ii) monthly, (iii) semi-annually,
+(iv) continuously?
+
+(b) Find the effective interest rate for each case.
+
+(c) Suppose the inflation rate is 2%. Calculate the inflation-adjusted
+interest rate for each case.
+
+(d) Suppose interest is compounded semi-annually. How long will it take for
+the bank balance to grow to £1,000?
+
+**Solution.**
+
+(a) Here $P=700$, $r=0.03$ and $T=3$. The amount is
+$P\left(1+\frac{r}{n}\right)^{nT}$, and $Pe^{rT}$ for continuous
+compounding.
+
+| Compounding | $n$ | Amount after 3 years |
+|---|---|---|
+| (i) annually | 1 | $700(1+0.03)^{3}=764.91$ |
+| (ii) monthly | 12 | $700\left(1+\frac{0.03}{12}\right)^{36}=765.84$ |
+| (iii) semi-annually | 2 | $700\left(1+\frac{0.03}{2}\right)^{6}=765.41$ |
+| (iv) continuously | | $700e^{0.03\times 3}=765.92$ |
+
+(b) The effective rate only looks at one year:
+$r_{\text{eff}}=\left(1+\frac{r}{n}\right)^n-1$, and $e^{r}-1$ for continuous
+compounding (put $P=1$ and $T=1$ in $Pe^{rT}$).
+
+(c) The inflation-adjusted rate is
+$r_{\text{real}}=\frac{1+r_{\text{eff}}}{1+0.02}-1$.
+
+| Compounding | (b) $r_{\text{eff}}$ | (c) $r_{\text{real}}$ |
+|---|---|---|
+| (i) annually | 3.0000% | 0.9804% |
+| (ii) monthly | 3.0416% | 1.0212% |
+| (iii) semi-annually | 3.0225% | 1.0025% |
+| (iv) continuously | 3.0455% | 1.0250% |
+
+(d) We need $T$ such that
+
+$$
+700\left(1+\frac{0.03}{2}\right)^{2T}=1000
+\quad\Longrightarrow\quad
+1.015^{2T}=\frac{1000}{700}
+$$
+
+Taking $\ln$ of both sides and using $\ln(a^b)=b\ln a$:
+
+$$
+2T\ln(1.015)=\ln\left(\frac{1000}{700}\right)
+\quad\Longrightarrow\quad
+T=\frac{\ln(1000/700)}{2\ln(1.015)}\approx 11.98 \text{ years}
+$$
+
+Interest is only paid every half year, so the balance reaches £1,000 after
+12 years.
 
 ## Spreadsheet
 
