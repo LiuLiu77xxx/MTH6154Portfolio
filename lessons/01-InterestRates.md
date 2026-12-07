@@ -70,6 +70,24 @@ way around.
 We only know a few values of the yield curve (O/N, 1W, 1M, ...). The rest are
 interpolated using sophisticated proprietary models.
 
+**Continuously compounded rates**
+
+If we break $[0,t]$ into $n$ smaller bits, where $n$ is the number of time
+chunks, the amount is
+
+$$
+P\left(1+\frac{rt}{n}\right)^n
+$$
+
+If $n\to\infty$ (we compound every millisecond), from calculus this becomes
+
+$$
+Pe^{rt}
+$$
+
+This rate $r$ is called the continuous rate. It is not used in trading, it
+just makes the maths easier.
+
 **Inflation and the real interest rate**
 
 CPI measures the price level of a basket of goods. Inflation is the
