@@ -144,8 +144,60 @@ show the APR.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+I won the lottery and want to put all £80,000 in a savings account for 30
+years. There are two accounts:
+
+- Account A: nominal rate 4.23%, compounded annually ($n=1$).
+- Account B: nominal rate 4.17%, compounded monthly ($n=12$).
+
+UK CPI inflation was 3.6% in the 12 months to October 2026 (ONS). I assume
+the interest rates and inflation stay the same for 30 years.
+
+**Step 1: amount after 30 years**
+
+$$
+A:\quad 80000\left(1+\frac{0.0423}{1}\right)^{1\times 30}=277250.36
+$$
+
+$$
+B:\quad 80000\left(1+\frac{0.0417}{12}\right)^{12\times 30}=278901.32
+$$
+
+So A gives £277,250.36 and B gives £278,901.32.
+
+**Step 2: effective rates**
+
+$$
+A:\quad r_{\text{eff}}=\left(1+\frac{0.0423}{1}\right)^{1}-1=4.23\%
+$$
+
+This is the same as the nominal rate because $n=1$.
+
+$$
+B:\quad r_{\text{eff}}=\left(1+\frac{0.0417}{12}\right)^{12}-1=4.2506\%
+$$
+
+**Step 3: real rates**
+
+$$
+A:\quad r_{\text{real}}=\frac{1+0.0423}{1+0.036}-1=0.6081\%,\qquad
+r_{\text{real}}\approx 4.23\%-3.6\%=0.63\%
+$$
+
+$$
+B:\quad r_{\text{real}}=\frac{1+0.042506}{1+0.036}-1=0.6280\%,\qquad
+r_{\text{real}}\approx 4.2506\%-3.6\%=0.6506\%
+$$
+
+The approximation is about 0.02% too high for both accounts.
+
+**Conclusion**
+
+If we only look at the nominal rate, we choose A. This is wrong, because B
+is compounded 12 times a year, so the interest earned every month also earns
+interest, and over one year B grows more than A. After 30 years B gives
+£1,650.96 more than A. After 3.6% inflation the real rate is only about
+0.6%, so the purchasing power of the money hardly grows.
 
 ## Solved exercises
 
