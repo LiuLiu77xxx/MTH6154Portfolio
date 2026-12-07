@@ -19,6 +19,25 @@ A spread is the difference between the rate a bank gets (e.g. NatWest from
 the BoE) and the rate it pays to another institution. Spreads are measured in
 basis points: 1 bp = 0.01%.
 
+**Return and rate of return**
+
+If we invest $P_0$ for $T$ years and get back $P_1$, then $P_1-P_0$ is the
+return. The rate of return $R$ is the percentage return, i.e. the money we
+earn divided by the money we invest:
+
+$$
+R=\frac{P_1-P_0}{P_0}
+$$
+
+All interest rates are annualised, so the annualised rate is
+
+$$
+r=\frac{R}{T}
+$$
+
+where $T$ is the length of the investment in years, e.g. $T=10/365$ for a
+10-day deposit.
+
 **Inflation and the real interest rate**
 
 CPI measures the price level of a basket of goods. Inflation is the
