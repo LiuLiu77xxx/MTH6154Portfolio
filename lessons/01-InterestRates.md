@@ -48,6 +48,28 @@ $$
 P\left(1+\frac{\text{SONIA}}{365}\right)^n
 $$
 
+**Yield curve**
+
+The 10-day rate is not exactly what we get from compounding today's SONIA,
+for two reasons:
+
+1. If the base rate changes, SONIA changes.
+2. Deposits for different dates have different supply and demand.
+
+So rates for different dates are different. The yield curve is the graph of
+interest rates against maturity (1W, 1M, 1Y, 10Y, 30Y, ...).
+
+In a healthy economy the short end is lower than the long end. Everyone has a
+salary and firms have business, so there is plenty of money to save in the
+bank. Short-term deposits have more supply, so short-term rates are low. In
+the long term, firms need to invest in buildings and factories, and
+individuals need to borrow for mortgages. The demand for long-term borrowing
+is big, so long-term rates are high. In an unhealthy economy it is the other
+way around.
+
+We only know a few values of the yield curve (O/N, 1W, 1M, ...). The rest are
+interpolated using sophisticated proprietary models.
+
 **Inflation and the real interest rate**
 
 CPI measures the price level of a basket of goods. Inflation is the
