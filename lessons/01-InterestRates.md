@@ -264,6 +264,61 @@ $$
 Interest is only paid every half year, so the balance reaches £1,000 after
 12 years.
 
+### Exercise 1.7 (from Exercise Sheet 1)
+
+**Question.** Suppose a bank offers interest that is continuously compounded
+at nominal rate 4%, but offers an introductory interest rate of 3% for the
+first year.
+
+(a) Let $r(t)$ denote the interest rate at time $t$ (in years). Sketch the
+graph of $r(t)$.
+
+(b) By splitting the integral at $t=1$, find the yield curve $\bar r(t)$ and
+sketch its graph.
+
+(c) If you deposit £500 in the bank today, how much will you have in the bank
+after three years?
+
+**Solution.**
+
+(a) The rate is 3% in the first year and 4% after that:
+
+$$
+r(t)=\begin{cases} 0.03, & t<1 \\ 0.04, & t\ge 1 \end{cases}
+$$
+
+The graph is a step: it jumps from 3% to 4% at $t=1$ (blue line below).
+
+(b) The yield curve is $\bar r(t)=\frac{1}{t}\int_0^t r(s)\,ds$.
+
+If $t\le 1$, then $\int_0^t 0.03\,ds=0.03t$, so $\bar r(t)=0.03$.
+
+If $t>1$, we split the integral at $t=1$:
+
+$$
+\int_0^t r(s)\,ds=\int_0^1 0.03\,ds+\int_1^t 0.04\,ds=0.03+0.04(t-1)=0.04t-0.01
+$$
+
+so
+
+$$
+\bar r(t)=0.04-\frac{0.01}{t}
+$$
+
+$\bar r(t)$ is flat at 3% until $t=1$, has no jump at $t=1$, and then
+increases towards 4% but never reaches it (orange line below).
+
+![Graph of r(t) and the yield curve](../images/01-ex7.png)
+
+(c) Since $3>1$, $\bar r(3)=0.04-\frac{0.01}{3}=3.6667\%$, so after three
+years we have
+
+$$
+500e^{\bar r(3)\times 3}=500e^{0.11}=558.14
+$$
+
+Check: $\bar r(3)\times 3=0.03\times 1+0.04\times 2=0.11$.
+
 ## Spreadsheet
 
 [01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
