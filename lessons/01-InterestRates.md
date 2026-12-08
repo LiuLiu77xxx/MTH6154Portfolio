@@ -319,6 +319,34 @@ years we have
 
 Check: $\bar r(3)\times 3=0.03\times 1+0.04\times 2=0.11$.
 
+### Exercise 1.10 (from Exercise Sheet 1)
+
+**Question.** Derive a formula that expresses a nominal interest rate $r_n$
+that is compounded $n$ times a year in terms of a nominal interest rate
+$r_m$ that is compounded $m$ times a year, assuming that both give rise to
+the same effective interest rate.
+
+**Solution.** The two effective rates are equal, and the $-1$ on both sides
+cancels:
+
+```math
+\left(1+\frac{r_n}{n}\right)^{n}=\left(1+\frac{r_m}{m}\right)^{m}
+```
+
+Taking the $n$-th root of both sides:
+
+```math
+1+\frac{r_n}{n}=\left(1+\frac{r_m}{m}\right)^{m/n}
+```
+
+Subtracting 1 and multiplying by $n$:
+
+```math
+r_n=n\left[\left(1+\frac{r_m}{m}\right)^{m/n}-1\right]
+```
+
+Check: if $m=n$, this gives $r_n=r_m$.
+
 ## Spreadsheet
 
 [01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
