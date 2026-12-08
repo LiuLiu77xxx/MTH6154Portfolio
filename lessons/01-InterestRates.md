@@ -40,7 +40,7 @@ where $T$ is the length of the investment in years, e.g. $T=10/365$ for a
 
 **Daily compounding**
 
-If we deposit money in the bank for one night at SONIA, then on the next day
+If we deposit $P$ in the bank for one night at SONIA, then on the next day
 deposit the total amount again, and keep doing this for many days, the amount
 after $n$ days is
 
@@ -50,8 +50,8 @@ P\left(1+\frac{\text{SONIA}}{365}\right)^n
 
 **Yield curve**
 
-The 10-day rate is not exactly what we get from compounding today's SONIA,
-for two reasons:
+The rate for a 10-day deposit is not exactly what we get from compounding
+today's SONIA, for two reasons:
 
 1. If the base rate changes, SONIA changes.
 2. Deposits for different dates have different supply and demand.
@@ -130,7 +130,7 @@ approximation works when $r$ and $i$ are small.
 **Nominal vs effective rate**
 
 The nominal rate is the rate written on the quote or contract. It is not
-what you actually pay, because the interest is compounded several times a
+what you actually pay when the interest is compounded more than once a
 year. The effective rate is how much the money actually grows in one year:
 
 ```math
@@ -140,7 +140,7 @@ r_{\text{eff}}=\left(1+\frac{r}{n}\right)^n-1
 where $n$ is the number of times interest is compounded per year. Rates with
 different compounding frequencies cannot be compared directly, and the
 nominal rate can be misleading, so the regulator (FCA) requires lenders to
-show the APR.
+show the APR (Annual Percentage Rate), which is the effective rate.
 
 ## My example
 
