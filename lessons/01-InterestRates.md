@@ -349,5 +349,13 @@ Check: if $m=n$, this gives $r_n=r_m$.
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx) is a compound
+interest calculator: it shows how much an investment grows, and what
+effective and real rates it earns, for different compounding frequencies.
+
+Change only the four yellow input cells, and everything else updates
+automatically.
+
+In the output table, compare the rows. Compounding more often raises the
+final amount, but the gains get smaller and smaller, so daily compounding is
+almost the same as continuous compounding.
