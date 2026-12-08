@@ -25,15 +25,15 @@ If we invest $P_0$ for $T$ years and get back $P_1$, then $P_1-P_0$ is the
 return. The rate of return $R$ is the percentage return, i.e. the money we
 earn divided by the money we invest:
 
-$$
+```math
 R=\frac{P_1-P_0}{P_0}
-$$
+```
 
 All interest rates are annualised, so the annualised rate is
 
-$$
+```math
 r=\frac{R}{T}
-$$
+```
 
 where $T$ is the length of the investment in years, e.g. $T=10/365$ for a
 10-day deposit.
@@ -44,9 +44,9 @@ If we deposit money in the bank for one night at SONIA, then on the next day
 deposit the total amount again, and keep doing this for many days, the amount
 after $n$ days is
 
-$$
+```math
 P\left(1+\frac{\text{SONIA}}{365}\right)^n
-$$
+```
 
 **Yield curve**
 
@@ -75,15 +75,15 @@ interpolated using sophisticated proprietary models.
 If we break $[0,t]$ into $n$ smaller bits, where $n$ is the number of time
 chunks, the amount is
 
-$$
+```math
 P\left(1+\frac{rt}{n}\right)^n
-$$
+```
 
 If $n\to\infty$ (we compound every millisecond), from calculus this becomes
 
-$$
+```math
 Pe^{rt}
-$$
+```
 
 This rate $r$ is called the continuous rate. It is not used in trading, it
 just makes the maths easier.
@@ -93,18 +93,18 @@ just makes the maths easier.
 $r(t)$ is a given function: the continuous interest rate valid in
 $(t, t+\delta t)$. If the rate changes over time, the amount at time $t$ is
 
-$$
+```math
 Pe^{\int_0^t r(s)\,ds}
-$$
+```
 
-$\int_0^t r(s)\,ds$ is the area under $r$ from $0$ to $t$. Dividing by $t$
+$`\int_0^t r(s)\,ds`$ is the area under $r$ from $0$ to $t$. Dividing by $t$
 gives the average of $r$:
 
-$$
+```math
 \bar r(t)=\frac{1}{t}\int_0^t r(s)\,ds
-$$
+```
 
-So the amount is $Pe^{\bar r(t)\,t}$, and $\bar r(t)$ is the value of the
+So the amount is $`Pe^{\bar r(t)\,t}`$, and $\bar r(t)$ is the value of the
 yield curve at $t$. If we do this for every $t$ and connect all the points,
 we get the whole yield curve.
 
@@ -113,16 +113,16 @@ we get the whole yield curve.
 CPI measures the price level of a basket of goods. Inflation is the
 percentage increase in CPI over a year:
 
-$$
+```math
 i=\frac{\mathrm{CPI}_t-\mathrm{CPI}_{t-1}}{\mathrm{CPI}_{t-1}}
-$$
+```
 
 The real interest rate measures the rate of return after adjusting for
 inflation, i.e. how many more things we can buy after one year:
 
-$$
+```math
 1+r_{\text{real}}=\frac{1+r}{1+i},\qquad r_{\text{real}}\approx r-i
-$$
+```
 
 where $r$ is the nominal rate and $i$ is the inflation rate. The
 approximation works when $r$ and $i$ are small.
@@ -133,9 +133,9 @@ The nominal rate is the rate written on the quote or contract. It is not
 what you actually pay, because the interest is compounded several times a
 year. The effective rate is how much the money actually grows in one year:
 
-$$
+```math
 r_{\text{eff}}=\left(1+\frac{r}{n}\right)^n-1
-$$
+```
 
 where $n$ is the number of times interest is compounded per year. Rates with
 different compounding frequencies cannot be compared directly, and the
@@ -155,39 +155,39 @@ the interest rates and inflation stay the same for 30 years.
 
 **Step 1: amount after 30 years**
 
-$$
+```math
 A:\quad 80000\left(1+\frac{0.0423}{1}\right)^{1\times 30}=277250.36
-$$
+```
 
-$$
+```math
 B:\quad 80000\left(1+\frac{0.0417}{12}\right)^{12\times 30}=278901.32
-$$
+```
 
 So A gives £277,250.36 and B gives £278,901.32.
 
 **Step 2: effective rates**
 
-$$
+```math
 A:\quad r_{\text{eff}}=\left(1+\frac{0.0423}{1}\right)^{1}-1=4.23\%
-$$
+```
 
 This is the same as the nominal rate because $n=1$.
 
-$$
+```math
 B:\quad r_{\text{eff}}=\left(1+\frac{0.0417}{12}\right)^{12}-1=4.2506\%
-$$
+```
 
 **Step 3: real rates**
 
-$$
+```math
 A:\quad r_{\text{real}}=\frac{1+0.0423}{1+0.036}-1=0.6081\%,\qquad
 r_{\text{real}}\approx 4.23\%-3.6\%=0.63\%
-$$
+```
 
-$$
+```math
 B:\quad r_{\text{real}}=\frac{1+0.042506}{1+0.036}-1=0.6280\%,\qquad
 r_{\text{real}}\approx 4.2506\%-3.6\%=0.6506\%
-$$
+```
 
 The approximation is about 0.02% too high for both accounts.
 
@@ -247,19 +247,19 @@ $r_{\text{real}}=\frac{1+r_{\text{eff}}}{1+0.02}-1$.
 
 (d) We need $T$ such that
 
-$$
+```math
 700\left(1+\frac{0.03}{2}\right)^{2T}=1000
 \quad\Longrightarrow\quad
 1.015^{2T}=\frac{1000}{700}
-$$
+```
 
 Taking $\ln$ of both sides and using $\ln(a^b)=b\ln a$:
 
-$$
+```math
 2T\ln(1.015)=\ln\left(\frac{1000}{700}\right)
 \quad\Longrightarrow\quad
 T=\frac{\ln(1000/700)}{2\ln(1.015)}\approx 11.98 \text{ years}
-$$
+```
 
 Interest is only paid every half year, so the balance reaches £1,000 after
 12 years.
@@ -283,39 +283,39 @@ after three years?
 
 (a) The rate is 3% in the first year and 4% after that:
 
-$$
+```math
 r(t)=\begin{cases} 0.03, & t<1 \\ 0.04, & t\ge 1 \end{cases}
-$$
+```
 
 The graph is a step: it jumps from 3% to 4% at $t=1$ (blue line below).
 
-(b) The yield curve is $\bar r(t)=\frac{1}{t}\int_0^t r(s)\,ds$.
+(b) The yield curve is $`\bar r(t)=\frac{1}{t}\int_0^t r(s)\,ds`$.
 
-If $t\le 1$, then $\int_0^t 0.03\,ds=0.03t$, so $\bar r(t)=0.03$.
+If $t\le 1$, then $`\int_0^t 0.03\,ds=0.03t`$, so $\bar r(t)=0.03$.
 
 If $t>1$, we split the integral at $t=1$:
 
-$$
+```math
 \int_0^t r(s)\,ds=\int_0^1 0.03\,ds+\int_1^t 0.04\,ds=0.03+0.04(t-1)=0.04t-0.01
-$$
+```
 
 so
 
-$$
+```math
 \bar r(t)=0.04-\frac{0.01}{t}
-$$
+```
 
 $\bar r(t)$ is flat at 3% until $t=1$, has no jump at $t=1$, and then
 increases towards 4% but never reaches it (orange line below).
 
 ![Graph of r(t) and the yield curve](../images/01-ex7.png)
 
-(c) Since $3>1$, $\bar r(3)=0.04-\frac{0.01}{3}=3.6667\%$, so after three
+(c) Since $3>1$, $`\bar r(3)=0.04-\frac{0.01}{3}=3.6667\%`$, so after three
 years we have
 
-$$
+```math
 500e^{\bar r(3)\times 3}=500e^{0.11}=558.14
-$$
+```
 
 Check: $\bar r(3)\times 3=0.03\times 1+0.04\times 2=0.11$.
 
