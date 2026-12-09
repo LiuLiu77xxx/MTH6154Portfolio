@@ -28,6 +28,19 @@ There are many ways of quoting rates, such as yearly or continuously
 compounded rates, and they are all conventions. The discount factor is the
 real thing: whichever rate we use, we get the same $D(t)$.
 
+**Net present value**
+
+The net present value (NPV) of cash flows $C_1,\dots,C_n$ paid at times
+$t_1,\dots,t_n$ is the sum of their present values:
+
+```math
+\text{NPV}=C_1D(t_1)+C_2D(t_2)+\cdots+C_nD(t_n)
+```
+
+In the real world, different dates have different rates (the yield curve).
+But in this module we assume the rate is the same for all dates, because
+otherwise the calculation would be too complicated.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
