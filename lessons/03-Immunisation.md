@@ -26,6 +26,30 @@ little, the NPV changes clearly: this is market risk. In the bottom two
 shapes the curve is flat at $r_0$, i.e. $\text{NPV}'(r_0)=0$, so if $r$
 moves a little, the NPV hardly changes and we are indifferent.
 
+**Immunisation to zero and first order**
+
+A sequence of cash flows is immune to zero order if
+
+```math
+\text{NPV}(r_0)=0
+```
+
+where $r_0$ is the current rate. This is the same as assets and liabilities
+being balanced: the present value of the positive cash flows equals the
+present value of the negative ones.
+
+It is immune to first order if
+
+```math
+\text{NPV}(r_0)=0\quad\text{and}\quad \text{NPV}'(r_0)=0
+```
+
+We need the second condition because otherwise, when the rate changes, the
+NPV also changes, and that causes market risk.
+
+In banking, $\text{NPV}'(r_0)$ is called Delta, $\Delta$. If $\Delta=0$, we
+say our position (all the cash flows we hold) is delta neutral, or hedged.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
