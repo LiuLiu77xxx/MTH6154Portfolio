@@ -229,6 +229,67 @@ Since $1-\beta=\frac{r}{1+r}$,
 Check: as $r\to\infty$, $\tau\to 1$, and as $r\to 0$, $\tau\to\infty$, as we
 guessed.
 
+### Exercise 3.3 (from Exercise Sheet 3)
+
+**Question.** A pension fund has liabilities of £20 million due in 10 years'
+time and £40 million due in 15 years' time, and has assets consisting of
+$P$ million pounds worth of 25-year zero-coupon bonds (i.e. an asset that pays
+$P$ million pounds in 25 years' time) and $Q$ million pounds in the bank. Suppose the
+interest rate is 7% and is continuously compounded.
+
+(a) By calculating present values and durations, find the values of $P$ and
+$Q$ that achieve first-order immunisation.
+
+(b) By calculating convexities, decide whether these values of $P$ and $Q$
+also achieve Reddington immunisation.
+
+(c) Explain briefly why the pension fund could not achieve first-order
+immunisation if instead of 25-year zero-coupon bonds they own 5-year
+zero-coupon bonds.
+
+**Solution.** All amounts are in £ million. Let $\beta=e^{-0.07}$, so a cash
+flow $C$ at time $t$ has present value $C\beta^t$.
+
+(a) For the liabilities:
+
+```math
+\text{PV}_L=20\beta^{10}+40\beta^{15}=23.93,\qquad
+\tau_L=\frac{10\times 20\beta^{10}+15\times 40\beta^{15}}{\text{PV}_L}=12.92\text{ years}
+```
+
+The assets are $Q$ in the bank at time 0 and the bond, with present value
+$B=P\beta^{25}$ at time 25:
+
+```math
+\text{PV}_A=Q+B,\qquad \tau_A=\frac{0\times Q+25B}{\text{PV}_A}
+```
+
+First-order immunisation needs $\text{PV}_A=\text{PV}_L$ and
+$\tau_A=\tau_L$, so
+
+```math
+25B=\tau_L\times\text{PV}_L=309.28\quad\Longrightarrow\quad B=12.37
+```
+
+```math
+P=\frac{B}{\beta^{25}}=\frac{12.37}{0.1738}=71.2,\qquad Q=\text{PV}_L-B=23.93-12.37=11.6
+```
+
+So the fund should hold £71.2m of 25-year bonds and £11.6m in the bank.
+
+(b) Convexity is the same as duration with $t^2$ instead of $t$:
+
+```math
+c_A=\frac{0^2\times Q+25^2B}{\text{PV}_A}=\frac{625\times 12.37}{23.93}=323.1,\qquad
+c_L=\frac{10^2\times 20\beta^{10}+15^2\times 40\beta^{15}}{\text{PV}_L}=173.1
+```
+
+Since $c_A\ge c_L$, the position is also Reddington immunised.
+
+(c) With 5-year bonds the assets would pay at times 0 and 5, so their
+duration would be at most 5 years. The liabilities' duration is 12.92
+years, which is too large, so the durations could never be equal.
+
 ## Spreadsheet
 
 [03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx): what it
