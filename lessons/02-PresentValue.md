@@ -77,6 +77,33 @@ For example, £50k a year forever with $r=3.75$% has NPV
 the money is, the less it is worth today: $\beta^i\to 0$, so the sum of all
 the payments is a limited number. This needs $r>0$, so that $\beta<1$.
 
+**Assets, liabilities and market risk**
+
+An asset is a positive cash flow, the money coming in, and a liability is a
+negative cash flow, the money we owe and have to pay out. $\text{NPV}_+$ is
+the present value of the assets and $\text{NPV}_-$ is the present value of
+the liabilities. They are balanced (or flat) if
+
+```math
+\text{NPV}_+=\text{NPV}_-
+```
+
+i.e. the money coming in exactly equals the money going out, so we can pay
+all our liabilities and have no money left over.
+
+But this only holds at the current rate $r$. Market risk is losing money
+unexpectedly because something financial changes. For example, if we put
+£1.33m in the trust fund and the rate goes down, each year we get less than
+£50k of interest, so the £1.33m is not enough. If the rate goes up, we get
+more interest, so we have cash in excess.
+
+Other types of risk:
+
+- Reputational risk: the reputation of a firm is damaged, so customers do
+  not want to work with it.
+- Credit risk: someone who owes us money cannot pay it back at all.
+- Settlement risk: someone will pay, but not on the agreed date.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
