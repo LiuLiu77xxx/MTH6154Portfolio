@@ -15,8 +15,8 @@ PV=C\cdot D(t)
 ```
 
 We cannot simply add £1 today and £1 in one year, because money earns
-interest: to compare £1 today with £1 in one year, we have to multiply by the
-exchange rate $1+r$.
+interest: to compare £1 today with £1 in one year, we have to multiply £1
+today by the exchange rate $1+r$.
 
 For a yearly compounded rate and for a continuously compounded rate:
 
