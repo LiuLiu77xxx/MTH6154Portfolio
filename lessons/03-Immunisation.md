@@ -125,8 +125,61 @@ $`\tau_+=\tau_-`$ and $`c_+\ge c_-`$.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+A company will receive two customer payments of £50,000, at the end of
+years 2 and 6 (assets), and has to repay two loans of £50,000, at the end of
+years 3 and 5 (liabilities). The interest rate is the Bank of England Bank
+Rate, 4% (5 November 2026). We assume it is continuously compounded and
+stays constant.
+
+**Step 1: present values.**
+
+```math
+\text{NPV}_+=50{,}000e^{-0.04\times 2}+50{,}000e^{-0.04\times 6}=£85{,}487.21
+```
+
+```math
+\text{NPV}_-=50{,}000e^{-0.04\times 3}+50{,}000e^{-0.04\times 5}=£85{,}282.56
+```
+
+They are not equal: the company's NPV is $`\text{NPV}_+-\text{NPV}_-=£204.65>0`$,
+so it is not immune to zero order, but it is close.
+
+**Step 2: durations.**
+
+```math
+\tau_+=\frac{2\times 50{,}000e^{-0.08}+6\times 50{,}000e^{-0.24}}{85{,}487.21}=3.84\text{ years}
+```
+
+```math
+\tau_-=\frac{3\times 50{,}000e^{-0.12}+5\times 50{,}000e^{-0.20}}{85{,}282.56}=3.96\text{ years}
+```
+
+The liabilities have the longer duration, so they are not immune to first
+order. Their present value is more sensitive to the rate, so if rates go up
+the company gains, and if rates go down it loses.
+
+**Step 3: convexities.**
+
+```math
+c_+=\frac{2^2\times 50{,}000e^{-0.08}+6^2\times 50{,}000e^{-0.24}}{85{,}487.21}=18.72,\qquad
+c_-=\frac{3^2\times 50{,}000e^{-0.12}+5^2\times 50{,}000e^{-0.20}}{85{,}282.56}=16.68
+```
+
+The assets have the larger convexity, because they are more spread out
+(years 2 and 6 instead of 3 and 5).
+
+**Step 4: what happens if the rate changes.**
+
+| Rate | $`\text{NPV}_+`$ (£) | $`\text{NPV}_-`$ (£) | NPV (£) | Change (£) |
+|---|---|---|---|---|
+| 3% | 88,851.74 | 88,731.96 | 119.78 | −84.87 |
+| 4% | 85,487.21 | 85,282.56 | 204.65 | |
+| 5% | 82,282.78 | 81,975.44 | 307.34 | +102.69 |
+
+This matches Step 2: when the rate rises the company gains, and when it falls
+the company loses. Also, the gain (£102.69) is larger than the loss
+(£84.87), because the assets have the larger convexity, so the curve bends
+upwards.
 
 ## Solved exercises
 
