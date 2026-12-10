@@ -6,8 +6,8 @@
 
 **Present value and discount factor**
 
-The present value of £$C$ paid at time $t$ is the amount we must deposit now,
-so that at time $t$ we get £$C$. The discount factor $D(t)$ is the present
+The present value of a cash flow $C$ paid at time $t$ is the amount we must deposit now,
+so that at time $t$ we get $C$. The discount factor $D(t)$ is the present
 value of £1 paid at time $t$, i.e. what £1 at time $t$ is worth today. So
 
 ```math
@@ -80,8 +80,8 @@ the payments is a limited number. This needs $r>0$, so that $\beta<1$.
 **Assets, liabilities and market risk**
 
 An asset is a positive cash flow, the money coming in, and a liability is a
-negative cash flow, the money we owe and have to pay out. $\text{NPV}_+$ is
-the present value of the assets and $\text{NPV}_-$ is the present value of
+negative cash flow, the money we owe and have to pay out. $`\text{NPV}_+`$ is
+the present value of the assets and $`\text{NPV}_-`$ is the present value of
 the liabilities. They are balanced (or flat) if
 
 ```math
