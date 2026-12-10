@@ -195,9 +195,54 @@ we need to save more if we still want to give the students £3,000 a year.
 
 ## Solved exercises
 
-### Exercise 2.x (from Exercise Sheet 2)
+### Exercise 2.2 (from Exercise Sheet 2)
 
-Question, then your solution.
+**Question.** After graduation you have two job offers, both for a fixed term
+of 3 years:
+
+- Company A offers you a salary of £65,000 at the end of the first year,
+  £75,000 at the end of the second year, and £115,000 at the end of your
+  final year.
+- Company B offers you a signing bonus of £15,000 when you start the job,
+  and then a constant salary of £79,000 at the end of each of the three
+  years.
+
+By comparing the present values of the pay packages, determine which company
+offers the better deal if the interest rate is 3.75% and is compounded
+(a) annually, (b) continuously.
+
+**Solution.**
+
+(a) With annual compounding, $D(t)=\frac{1}{(1+r)^t}$ and $r=0.0375$.
+
+```math
+\text{PV}_A=\frac{65{,}000}{1.0375}+\frac{75{,}000}{1.0375^2}+\frac{115{,}000}{1.0375^3}=£235{,}302.31
+```
+
+The signing bonus is paid today, so it is not discounted:
+
+```math
+\text{PV}_B=15{,}000+\frac{79{,}000}{1.0375}+\frac{79{,}000}{1.0375^2}+\frac{79{,}000}{1.0375^3}=£235{,}276.57
+```
+
+A is better, by £25.74.
+
+(b) With continuous compounding, $D(t)=e^{-rt}$.
+
+```math
+\text{PV}_A=65{,}000e^{-0.0375}+75{,}000e^{-0.0375\times 2}+115{,}000e^{-0.0375\times 3}=£234{,}952.09
+```
+
+```math
+\text{PV}_B=15{,}000+79{,}000\left(e^{-0.0375}+e^{-0.0375\times 2}+e^{-0.0375\times 3}\right)=£234{,}978.28
+```
+
+Now B is better, by £26.19.
+
+The answer changes because the continuously compounded rate has a higher
+effective rate, $e^{0.0375}-1\approx 3.82$%, so future money is discounted
+more. Most of A's money comes later, and the later the money, the more it is
+discounted, so A is affected more.
 
 ## Spreadsheet
 
