@@ -318,5 +318,18 @@ money, a vicious circle, and SVB collapsed.
 
 ## Spreadsheet
 
-[03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx): what it
-does, which cells to change and what to look at.
+[03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx) checks
+whether a company's assets and liabilities are immunised against small
+changes in interest rates. It starts with the company in **My example**.
+
+Change the rate in B5 and the cash flow amounts and times in B8:C11. The
+sheet shows the present value, duration and convexity of the assets and the
+liabilities, and the company's NPV at different rates.
+
+In B23:B25, the first check looks for equal present values. The second also
+needs equal durations. The third needs both checks to pass and the asset
+convexity to be at least as high as the liability convexity.
+
+Try Exercise 3.3 with the rate at 7%. With the numbers from the exercise
+(11.55803 at time 0 and 71.19127 at time 25, not rounded to one decimal
+place), all three checks should say **Yes**.
