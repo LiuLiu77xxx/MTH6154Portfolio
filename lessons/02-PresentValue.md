@@ -41,6 +41,42 @@ In the real world, different dates have different rates (the yield curve).
 But in this module we assume the rate is the same for all dates, because
 otherwise the calculation would be too complicated.
 
+**Geometric sums and perpetuities**
+
+If we get the same cash flow $C$ every year and $\beta=\frac{1}{1+r}$ is the
+one-year discount factor, then
+
+```math
+\text{NPV}=C\beta+C\beta^2+\cdots+C\beta^n=C\left(\beta+\beta^2+\cdots+\beta^n\right)
+```
+
+The bracket is a geometric sum: a sum like $x^a+x^{a+1}+\cdots+x^b$, where
+the exponents are in sequence. If we call it $S$, then
+$xS=x^{a+1}+\cdots+x^b+x^{b+1}$, so $S-xS=x^a-x^{b+1}$ and
+
+```math
+S=\frac{x^a-x^{b+1}}{1-x}
+```
+
+When $\lvert x\rvert<1$, $x^n\to 0$ as $n\to\infty$, so if the sum goes on
+forever we get the geometric series
+
+```math
+\sum_{i=1}^{\infty}x^i=\frac{x}{1-x}
+```
+
+A perpetuity pays the same amount every year forever. Using the geometric
+series with $x=\beta$, its NPV is
+
+```math
+\text{NPV}=\frac{C}{r}
+```
+
+For example, £50k a year forever with $r=3.75$% has NPV
+£50,000 / 0.0375 = £1.33m. The NPV is finite because the further in the future
+the money is, the less it is worth today: $\beta^i\to 0$, so the sum of all
+the payments is a limited number. This needs $r>0$, so that $\beta<1$.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
