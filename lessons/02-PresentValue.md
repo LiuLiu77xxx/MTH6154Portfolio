@@ -329,5 +329,10 @@ investment, so it is not affected by the interest rate.
 
 ## Spreadsheet
 
-[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx): what it
-does, which cells to change and what to look at.
+[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx) shows how much
+you need today to fund a scholarship that pays every year forever.
+
+Change the yellow cells B5 to B7 for the yearly payment, interest rate and
+first payment year. Use a rate above 1% so all five rates in the table
+are positive. Look at B10 to B12 to compare the three start dates, then
+check the table below to see how the amount changes with the rate.
