@@ -131,8 +131,43 @@ positive, the IRR does not exist.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+An alumnus wants to set up a scholarship for the maths department, paying
+£3,000 a year forever. The interest rate is the Bank of England Bank Rate,
+4% (5 November 2026). We assume it is compounded annually and stays
+constant.
+
+**Step 1.** If the first scholarship is paid in one year, the alumnus must
+put in
+
+```math
+\text{NPV}=\frac{C}{r}=\frac{3000}{0.04}=£75{,}000
+```
+
+This is enough because the interest each year is
+$`75{,}000\times 4\%=£3{,}000`$, exactly one scholarship, so the fund only
+pays out the interest and the £75,000 is never used up.
+
+**Step 2.** If the first scholarship is paid today, we pay £3,000 now and
+then a perpetuity starting in one year, so
+
+```math
+\text{NPV}=3000+\frac{3000}{0.04}=£78{,}000
+```
+
+The payment today does not need discounting, because $D(0)=1$.
+
+**Step 3.** If the student starts in five years and the first scholarship is
+paid at the end of year 5, then by Step 1 the fund must hold £75,000 at the
+end of year 4. We discount this back four years with the one-year discount
+factor $\beta=\frac{1}{1+r}$:
+
+```math
+\text{NPV}=75{,}000\,\beta^4=\frac{75{,}000}{1.04^4}=£64{,}110.31
+```
+
+This is less than £75,000 because the fund pays nothing for the first four
+years. It only earns interest, and the interest fills the gap: the money
+grows to £75,000 by the end of year 4.
 
 ## Solved exercises
 
