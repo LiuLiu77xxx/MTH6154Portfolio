@@ -183,9 +183,51 @@ upwards.
 
 ## Solved exercises
 
-### Exercise 3.x (from Exercise Sheet 3)
+### Exercise 3.1 (from Exercise Sheet 3)
 
-Question, then your solution.
+**Question.** Find the duration of a perpetuity. Before any calculation, try
+to guess intuitively what happens to the duration if the interest rate is
+very large or very small.
+
+**Solution.**
+
+*Guess.* The larger the rate, the smaller the duration. If the rate is very
+large, future money is worth almost nothing today, so almost all the weight
+is on the first payment and the duration is close to 1 year. If the rate is
+close to 0, all the payments have about the same weight, so the duration is
+the average of $1,2,3,\dots$, which goes to infinity.
+
+*Calculation.* Let $r$ be the annually compounded rate and
+$\beta=\frac{1}{1+r}$. The payment $C$ in year $i$ has present value
+$C\beta^i$, so we can cancel $C$:
+
+```math
+\tau=\frac{1\cdot C\beta+2\cdot C\beta^2+3\cdot C\beta^3+\cdots}{C\beta+C\beta^2+C\beta^3+\cdots}=\frac{\sum_{i=1}^{\infty}i\beta^i}{\sum_{i=1}^{\infty}\beta^i}
+```
+
+The denominator is a geometric series, $\sum_{i=1}^{\infty}\beta^i=\frac{\beta}{1-\beta}$.
+For the numerator, we differentiate $\sum_{i=1}^{\infty}x^i=\frac{x}{1-x}$
+with respect to $x$, using the quotient rule on the right:
+
+```math
+\sum_{i=1}^{\infty}i\,x^{i-1}=\frac{1\cdot(1-x)-x\cdot(-1)}{(1-x)^2}=\frac{1}{(1-x)^2}
+```
+
+Multiplying both sides by $x$ gives $`\sum_{i=1}^{\infty}i\,x^i=\frac{x}{(1-x)^2}`$,
+so with $x=\beta$,
+
+```math
+\tau=\frac{\beta/(1-\beta)^2}{\beta/(1-\beta)}=\frac{1}{1-\beta}
+```
+
+Since $1-\beta=\frac{r}{1+r}$,
+
+```math
+\tau=\frac{1+r}{r}=1+\frac{1}{r}
+```
+
+Check: as $r\to\infty$, $\tau\to 1$, and as $r\to 0$, $\tau\to\infty$, as we
+guessed.
 
 ## Spreadsheet
 
