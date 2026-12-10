@@ -290,6 +290,32 @@ Since $c_A\ge c_L$, the position is also Reddington immunised.
 duration would be at most 5 years. The liabilities' duration is 12.92
 years, which is too large, so the durations could never be equal.
 
+### Exercise 3.9 (from Exercise Sheet 3)
+
+**Question.** On Friday 10 March 2023, Silicon Valley Bank (SVB) collapsed.
+This bank took in lots of deposits (~\$189 billion) from Silicon Valley
+venture capital, and lent it to the US Government by buying long-dated US
+Treasury bonds. Given this information, and the contents of the lesson, what
+do you think might have happened?
+
+**Solution.** SVB's assets were long-dated US Treasury bonds, which have a
+long duration. Its liabilities were the customers' deposits, which can be
+withdrawn at any time, so they have a short duration. The durations did not
+match, so SVB was not immunised.
+
+In 2022 and early 2023, US interest rates rose very quickly. When rates
+increase a lot, the present value of long-dated bonds falls a lot. But the
+deposits hardly change, because SVB still has to pay them back in full. So
+the assets fell while the liabilities did not, and SVB lost money.
+
+Then there was a bank run. Depositors heard that SVB had lost money and were
+afraid they could not get their money back, so they went to withdraw it. The
+bank did not have so much cash, because it had used the deposits to buy the
+bonds, so it had to sell the bonds. Before, the loss was only on paper: if
+SVB did not sell, it could wait for rates to fall again. But now it had to
+sell, so the loss became real. Then more and more people withdrew their
+money, a vicious circle, and SVB collapsed.
+
 ## Spreadsheet
 
 [03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx): what it
