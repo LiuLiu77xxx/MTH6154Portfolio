@@ -121,12 +121,9 @@ good and NPV $>0$. If the IRR is smaller, the bank gives more interest, so
 the investment is bad and NPV $<0$.
 
 If $C_0<0$ and $C_1,\dots,C_n>0$, the IRR exists and is unique. As
-$r\to -1$, the denominators $(1+r)^{t_i}$ go to 0, so the present values of
-the future cash flows get larger and larger, and $f(r)\to +\infty$. As
-$r\to\infty$, the future money is worth less and less today, so only $C_0$ is
-left and $f(r)\to C_0<0$. So by the intermediate value theorem the IRR
-exists, and it is unique because $f(r)$ is decreasing: the curve always goes
-down, so it can only cross zero once.
+$r\to -1$, $f(r)\to +\infty$, and as $r\to\infty$, $f(r)\to C_0<0$. So by the
+intermediate value theorem the IRR exists, and it is unique because $f(r)$ is
+decreasing: the curve always goes down, so it can only cross zero once.
 
 If the signs change more than once, for example negative, positive,
 negative, there may be more than one IRR. If all the cash flows are
