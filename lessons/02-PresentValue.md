@@ -104,6 +104,34 @@ Other types of risk:
 - Credit risk: someone who owes us money cannot pay it back at all.
 - Settlement risk: someone will pay, but not on the agreed date.
 
+**Internal rate of return (IRR)**
+
+The IRR of cash flows $C_0,C_1,\dots,C_n$ at times $0,t_1,\dots,t_n$ is the
+rate $r$ such that the NPV equals zero:
+
+```math
+f(r)=C_0+\frac{C_1}{(1+r)^{t_1}}+\cdots+\frac{C_n}{(1+r)^{t_n}}=0
+```
+
+The IRR is the investment's own interest rate. It is like a bank rate with
+the same effect: if we put the money in a bank at the IRR, we would get
+exactly the cash flows of the investment. If the IRR is larger than the
+prevailing interest rate, the bank would give us less, so the investment is
+good and NPV $>0$. If the IRR is smaller, the bank gives more interest, so
+the investment is bad and NPV $<0$.
+
+If $C_0<0$ and $C_1,\dots,C_n>0$, the IRR exists and is unique. As
+$r\to -1$, the denominators $(1+r)^{t_i}$ go to 0, so the present values of
+the future cash flows get larger and larger, and $f(r)\to +\infty$. As
+$r\to\infty$, the future money is worth less and less today, so only $C_0$ is
+left and $f(r)\to C_0<0$. So by the intermediate value theorem the IRR
+exists, and it is unique because $f(r)$ is decreasing: the curve always goes
+down, so it can only cross zero once.
+
+If the signs change more than once, for example negative, positive,
+negative, there may be more than one IRR. If all the cash flows are
+positive, the IRR does not exist.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
