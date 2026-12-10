@@ -244,6 +244,38 @@ effective rate, $e^{0.0375}-1\approx 3.82$%, so future money is discounted
 more. Most of A's money comes later, and the later the money, the more it is
 discounted, so A is affected more.
 
+### Exercise 2.3 (from Exercise Sheet 2)
+
+**Question.** You buy a car with a loan of £12,000, to be repaid in 36 equal
+monthly instalments, the first one in a month's time. The interest rate is
+6%, compounded monthly. Calculate the monthly instalment.
+
+**Solution.** The monthly rate is 6% / 12 = 0.5%, so the one-month discount
+factor is $\beta=\frac{1}{1.005}$. Let $C$ be the monthly instalment.
+
+The present value of the 36 payments equals £12,000, because our asset
+equals our liability: the present value of the positive cash flows equals
+the present value of the negative ones, $`\text{NPV}_+=\text{NPV}_-`$. So
+
+```math
+12{,}000=C\beta+C\beta^2+\cdots+C\beta^{36}=C\left(\beta+\beta^2+\cdots+\beta^{36}\right)
+```
+
+The bracket is a geometric sum with $x=\beta$, $a=1$ and $b=36$, so
+
+```math
+\beta+\beta^2+\cdots+\beta^{36}=\frac{\beta-\beta^{37}}{1-\beta}
+```
+
+and
+
+```math
+C=\frac{12{,}000}{\dfrac{\beta-\beta^{37}}{1-\beta}}=£365.06
+```
+
+In total we pay back $36C\approx £13{,}142.28$, and the extra
+£1,142.28 is the interest paid to the bank.
+
 ## Spreadsheet
 
 [02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx): what it
