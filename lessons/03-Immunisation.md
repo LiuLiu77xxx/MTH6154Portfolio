@@ -50,6 +50,29 @@ NPV also changes, and that causes market risk.
 In banking, $\text{NPV}'(r_0)$ is called Delta, $\Delta$. If $\Delta=0$, we
 say our position (all the cash flows we hold) is delta neutral, or hedged.
 
+**Gamma and Reddington immunisation**
+
+After first order immunisation, if the rate moves a bit more, the U shape
+makes money and the ∩ shape loses money. We tell them apart with the second
+derivative $\text{NPV}''(r_0)$, which in trading is called Gamma, $\Gamma$.
+Long gamma means $\text{NPV}''(r_0)>0$ and short gamma means
+$\text{NPV}''(r_0)<0$.
+
+A sequence of cash flows is Reddington immunised if
+
+```math
+\text{NPV}(r_0)=0,\qquad \text{NPV}'(r_0)=0,\qquad \text{NPV}''(r_0)\ge 0
+```
+
+i.e. it is immune to zero order and to first order, and it is long gamma.
+Then $\text{NPV}(r)$ near $r_0$ is a U shape with its lowest point at $r_0$
+on the $r$-axis, so if the rate moves a bit in either direction, we make
+money.
+
+But if the rate moves a lot, we don't know what happens: $\text{NPV}(r_0)$,
+$\text{NPV}'(r_0)$ and $\text{NPV}''(r_0)$ only tell us what happens near
+$r_0$, not the shape of the whole curve.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
