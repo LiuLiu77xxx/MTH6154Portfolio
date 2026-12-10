@@ -169,6 +169,30 @@ This is less than £75,000 because the fund pays nothing for the first four
 years. It only earns interest, and the interest fills the gap: the money
 grows to £75,000 by the end of year 4.
 
+**Step 4.** Suppose the alumnus has put in £75,000 at 4% and then the rate
+changes. If the rate falls to 3.5%, we need
+
+```math
+\frac{3000}{0.035}=£85{,}714.29
+```
+
+because we earn less interest: £75,000 only earns £2,625 a year, which is
+£375 short, so the £75,000 is not enough. If the rate rises to 4.5%, we only
+need
+
+```math
+\frac{3000}{0.045}=£66{,}666.67
+```
+
+because the same money earns more interest: £75,000 earns £3,375 a year,
+which is £375 more than we need.
+
+This is market risk. At 4% the fund is balanced: we never use the £75,000
+and only give the students the interest we earn. But if the rate changes,
+the balance is broken. A higher rate is good for us, because we earn more,
+or we could have saved less. A lower rate is bad, because we earn less, so
+we need to save more if we still want to give the students £3,000 a year.
+
 ## Solved exercises
 
 ### Exercise 2.x (from Exercise Sheet 2)
