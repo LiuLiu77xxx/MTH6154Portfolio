@@ -52,7 +52,7 @@ say our position (all the cash flows we hold) is delta neutral, or hedged.
 
 **Gamma and Reddington immunisation**
 
-After first order immunisation, if the rate moves a bit more, the U shape
+After first-order immunisation, if the rate moves a bit more, the U shape
 makes money and the ∩ shape loses money. We tell them apart with the second
 derivative $\text{NPV}''(r_0)$, which in trading is called Gamma, $\Gamma$.
 Long gamma means $\text{NPV}''(r_0)>0$ and short gamma means
@@ -154,8 +154,8 @@ so it is not immune to zero order, but it is close.
 \tau_-=\frac{3\times 50{,}000e^{-0.12}+5\times 50{,}000e^{-0.20}}{85{,}282.56}=3.96\text{ years}
 ```
 
-The liabilities have the longer duration, so they are not immune to first
-order. Their present value is more sensitive to the rate, so if rates go up
+The liabilities have the longer duration, so the cash flows are not immune
+to first order. Their present value is more sensitive to the rate, so if rates go up
 the company gains, and if rates go down it loses.
 
 **Step 3: convexities.**
@@ -245,7 +245,7 @@ also achieve Reddington immunisation.
 
 (c) Explain briefly why the pension fund could not achieve first-order
 immunisation if instead of 25-year zero-coupon bonds they own 5-year
-zero-coupon bonds.
+zero-coupon bonds (i.e. an asset that pays a fixed sum in 5 years' time).
 
 **Solution.** All amounts are in £ million. Let $\beta=e^{-0.07}$, so a cash
 flow $C$ at time $t$ has present value $C\beta^t$.
