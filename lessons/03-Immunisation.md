@@ -73,6 +73,25 @@ But if the rate moves a lot, we don't know what happens: $\text{NPV}(r_0)$,
 $\text{NPV}'(r_0)$ and $\text{NPV}''(r_0)$ only tell us what happens near
 $r_0$, not the shape of the whole curve.
 
+**It does not matter which type of rate we use**
+
+Suppose team A uses an annually compounded rate $r_A$ and team B uses a
+continuously compounded rate $r_B$, for the same cash flows. They are in the
+same market, so their one-year discount factors are the same,
+$\frac{1}{1+r_A}=e^{-r_B}$, and so their NPVs are the same.
+
+But their Deltas are different. Since $r_B=\ln(1+r_A)$, by the chain rule
+
+```math
+\Delta_A=\Delta_B\cdot\frac{\partial r_B}{\partial r_A}=\frac{\Delta_B}{1+r_A}
+```
+
+The factor $\frac{1}{1+r_A}$ is positive and not zero, so $\Delta_A$ and
+$\Delta_B$ have the same sign, and $\Delta_A=0$ if and only if $\Delta_B=0$.
+The same is true for the second derivatives when $\Delta=0$. So both teams
+agree on whether the cash flows are Reddington immune: Reddington
+immunisation is independent of what rates we use.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
