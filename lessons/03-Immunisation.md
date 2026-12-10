@@ -92,6 +92,37 @@ The same is true for the second derivatives when $\Delta=0$. So both teams
 agree on whether the cash flows are Reddington immune: Reddington
 immunisation is independent of what rates we use.
 
+**Assets, liabilities, duration and convexity**
+
+If we separate the positive cash flows (assets) from the negative ones
+(liabilities), then
+
+```math
+\text{NPV}(r)=\text{NPV}_+(r)-\text{NPV}_-(r)
+```
+
+so the cash flows are immune to zero order if
+$`\text{NPV}_+(r_0)=\text{NPV}_-(r_0)`$, to first order if also
+$`\text{NPV}_+'(r_0)=\text{NPV}_-'(r_0)`$, and Reddington immune if also
+$`\text{NPV}_+''(r_0)\ge\text{NPV}_-''(r_0)`$.
+
+The duration $\tau$ of a sequence of positive cash flows is the weighted
+average of the times at which we are paid, weighted by the present value of
+each cash flow. In other words, it is the average time until we get paid, in
+years. With a continuously compounded rate $r$,
+
+```math
+\tau=-\frac{\text{NPV}_+'(r)}{\text{NPV}_+(r)}
+```
+
+So the cash flows are immune to first order if and only if
+$`\text{NPV}_+=\text{NPV}_-`$ and $`\tau_+=\tau_-`$.
+
+The convexity $c$ is the weighted average of $t^2$, weighted by the present
+value, and $`c=\frac{\text{NPV}_+''(r)}{\text{NPV}_+(r)}`$. The cash flows are
+Reddington immune if and only if $`\text{NPV}_+=\text{NPV}_-`$,
+$`\tau_+=\tau_-`$ and $`c_+\ge c_-`$.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
