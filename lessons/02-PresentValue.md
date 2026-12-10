@@ -276,6 +276,57 @@ C=\frac{12{,}000}{\dfrac{\beta-\beta^{37}}{1-\beta}}=£365.06
 In total we pay back $36C\approx £13{,}142.28$, and the extra
 £1,142.28 is the interest paid to the bank.
 
+### Exercise 2.6 (from Exercise Sheet 2)
+
+**Question.** Consider the cash flows $C_0=-10{,}000$, $C_1=20{,}800$ and
+$C_2=-10{,}815$ (in £) at times $t_0=0$, $t_1=1$, $t_2=2$.
+
+(a) Write down the net present value as a function of the yearly compounded
+interest rate $r$, $\text{NPV}(r)$.
+
+(b) What kind of equation do you need to solve to find the value of $r$ for
+which $\text{NPV}(r)=0$? Hint: change to the variable $\beta=1/(1+r)$.
+
+(c) What is the internal rate of return of this investment? Do you notice
+something funny? What is going on?
+
+(d) What happens to the IRR if rates go up or down a bit?
+
+**Solution.**
+
+(a)
+
+```math
+\text{NPV}(r)=-10{,}000+\frac{20{,}800}{1+r}-\frac{10{,}815}{(1+r)^2}
+```
+
+(b) With $\beta=\frac{1}{1+r}$, $\text{NPV}(r)=0$ becomes a quadratic
+equation in $\beta$:
+
+```math
+-10{,}000+20{,}800\beta-10{,}815\beta^2=0
+\quad\Longleftrightarrow\quad
+10{,}815\beta^2-20{,}800\beta+10{,}000=0
+```
+
+(c) By the quadratic formula,
+
+```math
+\beta=\frac{20{,}800\pm\sqrt{20{,}800^2-4\times 10{,}815\times 10{,}000}}{2\times 10{,}815}=\frac{20{,}800\pm\sqrt{40{,}000}}{21{,}630}=\frac{20{,}800\pm 200}{21{,}630}
+```
+
+so $\beta_1=\frac{21{,}000}{21{,}630}\approx 0.9709$ and
+$\beta_2=\frac{20{,}600}{21{,}630}\approx 0.9524$. Since
+$r=\frac{1}{\beta}-1$, we get $r_1=3$% and $r_2=5$%.
+
+There are two IRRs, because the curve crosses zero twice. This is because
+the signs change twice: negative, positive, negative. The theorem only works
+when the first cash flow is negative and all the others are positive (or the
+other way around), so here the IRR is not well defined.
+
+(d) The IRR does not change. It is only decided by the cash flows of the
+investment, so it is not affected by the interest rate.
+
 ## Spreadsheet
 
 [02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx): what it
