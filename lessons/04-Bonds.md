@@ -68,6 +68,37 @@ In the real world there is no arbitrage, so the price of the bond must be
 $e^{-rT}P$, its present value today. This is called a proof by
 no-arbitrage.
 
+**Coupon bonds**
+
+The price of a bond with coupons is the sum of the discounted values of all
+its cash flows: the coupons and the face value. For the 10-year bond above,
+with a continuously compounded rate $r$, the $i$-th coupon is paid after
+$\frac{i}{2}$ years, so
+
+```math
+\text{price}=\sum_{i=1}^{20}e^{-r\cdot\frac{i}{2}}\times £15{,}000+e^{-10r}\times £1\text{m}
+```
+
+This can also be proved by no-arbitrage, as above. However, this formula
+does not take into account credit risk, or different interest rates for
+different dates.
+
+**Bond yield**
+
+We can look at an investment in cash terms, for example the price $P_0$,
+the amount received $P_1$ and the profit $P_1-P_0$, or as a rate of return
+in %. A percentage is nicer, because we can compare it with other rates,
+such as interest rates and inflation rates. Cash amounts also cannot
+compare bonds in different currencies, or a 10-year bond with a 15-year
+bond, but a percentage can.
+
+The rate of return of an investment is its internal rate of return (IRR).
+In the case of a bond, the IRR is called the bond yield. With
+$\beta=\frac{1}{1+r}$, the equation for the yield is a polynomial in
+$\beta$. Only in simple cases, such as three cash flows, can it be solved
+by hand. In general it is solved numerically, for example by trial and
+error in Excel.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
