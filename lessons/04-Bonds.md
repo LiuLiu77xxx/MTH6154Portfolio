@@ -99,6 +99,48 @@ $\beta$. Only in simple cases, such as three cash flows, can it be solved
 by hand. In general it is solved numerically, for example by trial and
 error in Excel.
 
+**Spot rates, forward rates and FRAs**
+
+So far we assumed that all rates are $r$ and stay the same over time. Now
+different dates have different rates. With yearly compounding, the spot
+rate $s_T$ is the interest rate for time $T$:
+
+```math
+D(T)=\frac{1}{(1+s_T)^T}
+```
+
+If we plot $s_T$ against $T$, we get the yield curve.
+
+For example, a customer will receive \$150m in one year, and two years from
+now they will use this money to pay for a factory. So they want to save
+the money in the bank between year 1 and year 2, and they ask the bank for
+a guaranteed interest rate for this period. This rate is the forward rate
+$f_{12}$: it is decided today, but used for a period in the future. The
+contract in which both sides agree to use this rate is called a forward
+rate agreement (FRA).
+
+The bank has a risk. If it just chooses some rate and interest rates go
+down, it will lose money, because it has to pay the customer more interest
+than the market rate. The fair rate is decided by today's spot rates:
+
+```math
+1+f_{12}=\frac{(1+s_2)^2}{1+s_1}
+```
+
+With this rate, the NPV of the deal is zero, so it is fair for both sides,
+and the bank can hedge the risk in two steps. At $t=0$, it borrows
+$`\$150\text{m}\cdot\frac{1}{1+s_1}`$, to be repaid at $t=1$, and saves
+this money in a deposit until $t=2$ at the rate $s_2$. At $t=1$, the
+customer gives the bank \$150m, which exactly repays the loan. At $t=2$,
+the deposit has grown to
+
+```math
+\$150\text{m}\cdot\frac{(1+s_2)^2}{1+s_1}=\$150\text{m}\cdot(1+f_{12}),
+```
+
+which is exactly what the bank has to pay the customer. So the bank has no
+risk.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
