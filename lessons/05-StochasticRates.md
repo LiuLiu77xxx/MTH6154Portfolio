@@ -51,6 +51,28 @@ year. The course website uses compounding instead,
 $`(1+f_{t_1,t_2})^{t_2-t_1}=\frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}`$,
 which gives the same rate when $t_2-t_1$ is one year.
 
+**Stochastic interest rates**
+
+$R(t,t+\Delta T)$ is the interest rate valid at time $t$ for a deposit of
+length $\Delta T$. For example, $R(1,1+\frac{1}{12})$ is the rate for a
+one-month deposit made in one year's time. We do not know it today, so it
+is a random variable, and we model it as a normal random variable,
+$R(t,t+\Delta T)\sim N(\mu,\sigma^2)$. Here $\mu$ is the interest rate that
+we expect, and the standard deviation $\sigma$ represents how unsure we
+are.
+
+$R(t,t+\Delta T)$ is a continuously compounded rate, so an amount $P$ deposited
+at time $t$ grows to
+
+```math
+£P\cdot e^{R(t,t+\Delta T)\cdot\Delta T}
+```
+
+at time $t+\Delta T$. Here $P$, $\Delta T$, $\mu$ and $\sigma$ are numbers,
+but $R(t,t+\Delta T)$ is random, so the amount of cash is random too. We
+can then calculate probabilities, for example the probability that we get
+more than a certain amount. Probabilities like this can measure risk.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
