@@ -28,8 +28,8 @@ more likely to default, so the Coca-Cola bond is worth more.
 **Zero-coupon bonds and no-arbitrage**
 
 A zero-coupon bond pays an amount $P$ only once, at time $T$, for example
-US and UK Treasury Bills. Its price should be its present value
-$D(T)\cdot P=e^{-rT}P$. We can prove this using arbitrage, which means
+US and UK Treasury Bills. With a continuously compounded rate $r$, its
+price should be its present value $D(T)\cdot P=e^{-rT}P$. We can prove this using arbitrage, which means
 making money with no risk.
 
 If someone quotes a price $P_0<e^{-rT}P$, we borrow $P_0$ from the bank to
