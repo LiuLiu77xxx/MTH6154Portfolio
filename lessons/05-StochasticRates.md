@@ -73,6 +73,26 @@ but $R(t,t+\Delta T)$ is random, so the amount of cash is random too. We
 can then calculate probabilities, for example the probability that we get
 more than a certain amount. Probabilities like this can measure risk.
 
+**The lognormal distribution**
+
+If $X$ is a normal random variable, $X\sim N(\mu,\sigma^2)$, then $Y=e^X$ is
+said to be lognormal. $e^X$ is not normal, because it is only positive.
+Lognormal random variables are often used in finance, because they are
+bigger than zero, and financial assets always have values bigger than
+zero. The amount of cash in the deposit above is lognormal, so its
+expected value is the expectation of a lognormal random variable.
+
+We cannot simply say $E(e^X)=e^{E(X)}=e^{\mu}$, because in general
+$E(g(X))\neq g(E(X))$. In fact, by Jensen's theorem, $E(g(X))>g(E(X))$ for
+a convex function $g$, so $E(e^X)>e^{\mu}$. The correct result is
+
+```math
+E(Y)=e^{\mu+\frac{\sigma^2}{2}}
+```
+
+It is proved by writing $X=\mu+\sigma Z$ with $Z\sim N(0,1)$ and using
+completion of the square.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
