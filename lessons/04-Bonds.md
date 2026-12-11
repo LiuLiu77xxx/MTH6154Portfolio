@@ -1,0 +1,50 @@
+# 4. Bonds
+
+[Back to contents](../README.md)
+
+## Summary
+
+**What is a bond?**
+
+A bond is similar to a loan. The issuer, for example a company or a
+government, is the borrower, and the holder is the lender: an investor who
+pays money today and is paid back later.
+
+A bond makes two types of payments. Coupons are smaller regular fixed
+amounts, like interest. The face value $F$ is a large sum paid at the end,
+like the amount lent. On the last date the holder receives the last coupon
+and the face value. More precisely, the final payment is $R\cdot F$, where
+the redemption rate $R$ is the fraction of the face value paid back,
+typically $`R=100\%`$.
+
+For example, a 10-year bond with face value £1m and semi-annual coupons at
+rate 3% pays a coupon $`C=\frac{3\%}{2}\times £1\text{m}=£15{,}000`$ every half
+year, 20 times in total, and £1m at the end.
+
+The payments are fixed in the contract. So if interest rates go up, the
+holder still receives the same cash flows, but their present value goes
+down: the value of the bond goes down. If rates go down, its value goes up.
+
+Bonds issued by companies are called corporate bonds and carry more credit
+risk. Bonds issued by governments are called sovereign bonds. They are
+typically less risky, but they usually pay less. For example, suppose
+Coca-Cola and a small, unknown company, RandomCola, issue identical bonds.
+Coca-Cola is a large, well-known company, so it is less likely to default.
+RandomCola is more likely to default, and then the holder may get neither
+the coupons nor the face value back. So the Coca-Cola bond is worth more.
+
+## My example
+
+A situation you made up (your own numbers, not the ones in the lecture
+notes), worked step by step.
+
+## Solved exercises
+
+### Exercise 4.x (from Exercise Sheet 4)
+
+Question, then your solution.
+
+## Spreadsheet
+
+[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx): what it
+does, which cells to change and what to look at.
