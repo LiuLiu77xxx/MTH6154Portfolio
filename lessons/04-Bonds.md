@@ -33,6 +33,41 @@ Coca-Cola is a large, well-known company, so it is less likely to default.
 RandomCola is more likely to default, and then the holder may get neither
 the coupons nor the face value back. So the Coca-Cola bond is worth more.
 
+**Zero-coupon bonds and no-arbitrage**
+
+A zero-coupon bond pays no coupons: it pays an amount $P$ only once, at
+time $T$. Zero-coupon bonds are typically short term (less than one year),
+for example US and UK Treasury Bills.
+
+Intuitively, its price today should be its present value $D(T)\cdot P$,
+and with a continuously compounded rate $r$, $D(T)=e^{-rT}$. We can prove
+this using arbitrage, which means making money with no risk.
+
+Suppose someone quotes the bond at a price $P_0<e^{-rT}P$. Then we buy it.
+At $t=0$, we borrow $P_0$ from the bank to buy the bond. At $t=T$, we
+receive $P$ and pay the bank back $e^{rT}P_0$, the loan with interest. What
+is left is
+
+```math
+P-e^{rT}P_0=e^{rT}\left(e^{-rT}P-P_0\right)>0
+```
+
+It is positive because $P_0$ is smaller than the present value today, so
+even after paying the interest we still make money.
+
+If instead $P_0>e^{-rT}P$, we sell. At $t=0$, we write a promise to pay $P$
+at $t=T$. This promise is a bond. We sell it for $P_0$ and save $P_0$ in the
+bank. At $t=T$, the bank gives us $e^{rT}P_0$, the money plus interest. We
+pay $P$ to the holder, and what is left is pure profit:
+
+```math
+e^{rT}P_0-P=e^{rT}\left(P_0-e^{-rT}P\right)>0
+```
+
+In the real world there is no arbitrage, so the price of the bond must be
+$e^{-rT}P$, its present value today. This is called a proof by
+no-arbitrage.
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
