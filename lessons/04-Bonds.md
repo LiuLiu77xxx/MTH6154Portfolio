@@ -275,6 +275,30 @@ up to year 3 and $s_4$ up to year 4:
 \text{PV}=\frac{£100}{(1+s_3)^3}+\frac{£100}{(1+s_4)^4}=\frac{£100}{1.141}+\frac{£100}{1.19919}=£87.64+£83.39=£171.03
 ```
 
+### Exercise 4.7 (from Exercise Sheet 4)
+
+**Question.** Suppose that a broker quotes the prices of unit zero-coupon
+bonds, with maturity times of 0.5, 1.0, 1.5 and 2.0 years, to be 0.95,
+0.92, 0.86 and 0.84 respectively.
+
+(a) What are these numbers also called?
+
+(b) Calculate the no-arbitrage price of a 2-year bond with face value
+£500,000, semi-annual coupons at rate 4% per annum, and no redemption
+payment.
+
+**Solution.**
+
+(a) They are the discount factors $D(0.5)$, $D(1.0)$, $D(1.5)$ and $D(2.0)$.
+
+(b) Each coupon is $`\frac{4\%}{2}\times £500{,}000=£10{,}000`$, paid 4
+times, and there is no redemption payment. Each coupon is multiplied by the
+discount factor for its time:
+
+```math
+P=£10{,}000\times0.95+£10{,}000\times0.92+£10{,}000\times0.86+£10{,}000\times0.84=£35{,}700
+```
+
 ## Spreadsheet
 
 [04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx): what it
