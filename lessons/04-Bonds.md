@@ -145,9 +145,82 @@ coupons, I pay only £950 but get back £1,000 at the end, an extra gain of
 
 ## Solved exercises
 
-### Exercise 4.x (from Exercise Sheet 4)
+### Exercise 4.2 (from Exercise Sheet 4)
 
-Question, then your solution.
+**Question.** A 3-year bond has face value £200,000, semi-annual coupons at
+rate 6% per annum, and is redeemable at par, so its cash flows at times
+0.5, 1.0, …, 3.0 are £6,000 five times and then £206,000. The semiannually
+compounded rate is $r$. Show by no-arbitrage that the price of the bond
+must be the present value of its cash flows,
+
+```math
+\text{PV}=\sum_{i=1}^{6}\frac{£6{,}000}{(1+r/2)^i}+\frac{£200{,}000}{(1+r/2)^6}
+```
+
+Suppose a market participant quotes a price $P_0<\text{PV}$.
+
+(a) To take advantage of this mispricing, should you buy or sell the bond?
+
+(b) What do you need to buy it, and how can you get it?
+
+(c) What happens at time $t=1/2$?
+
+(d) What happens at times $t=2/2,\dots,6/2$, and what is your net position
+at maturity?
+
+(e) Is there an arbitrage? What can we conclude?
+
+(f) What could you do if the bond were overvalued?
+
+(g) What is the conclusion of this exercise?
+
+**Solution.**
+
+(a) The market participant undervalues the bond, so I buy it from them,
+because it is cheaper than its present value.
+
+(b) I need an amount $P_0$ in cash, which I borrow from a bank. The loan is repaid
+with interest at maturity, so I will owe $`P_0(1+r/2)^6`$.
+
+(c) At $t=1/2$ I receive the first coupon of £6,000, which I put in a bank
+deposit.
+
+(d) At $t=2/2,\dots,6/2$ I receive the other coupons and put them in the
+deposit too. At maturity the first coupon has been in the deposit for five
+half-years, the second for four, and so on, so the deposit has grown to
+
+```math
+£6{,}000\left(1+\tfrac{r}{2}\right)^5+£6{,}000\left(1+\tfrac{r}{2}\right)^4+\dots+£6{,}000\left(1+\tfrac{r}{2}\right)+£6{,}000
+```
+
+I also receive the face value £200,000 and repay the loan, so my net
+position is
+
+```math
+£6{,}000\left(1+\tfrac{r}{2}\right)^5+\dots+£6{,}000+£200{,}000-P_0\left(1+\tfrac{r}{2}\right)^6=\left(1+\tfrac{r}{2}\right)^6\left(\text{PV}-P_0\right)
+```
+
+This is positive, because $`(1+r/2)^6>0`$ and $`\text{PV}-P_0>0`$ by
+hypothesis.
+
+(e) Yes, this is an arbitrage: I used no money of my own, all the cash
+flows are known today, so there is no risk, and my net position at maturity
+is positive. So no one in the market would quote a price $P_0<\text{PV}$.
+
+(f) If $P_0>\text{PV}$, I sell them the bond, which means I promise to pay
+them its cash flows. At $t=0$ I receive $P_0$ and put it in a deposit.
+Every half-year I take £6,000 out of the deposit to pay the coupon, and the
+rest keeps earning interest. At maturity I pay £206,000 and I am left with
+
+```math
+\left(1+\tfrac{r}{2}\right)^6\left(P_0-\text{PV}\right)>0
+```
+
+so this is also an arbitrage.
+
+(g) If the price is too low or too high, there is an arbitrage, in
+different ways. So if there is no arbitrage, the price of the bond can
+only be equal to the sum of the discounted cash flows, $\text{PV}$.
 
 ## Spreadsheet
 
