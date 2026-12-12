@@ -6,12 +6,12 @@
 
 **Variance of a lognormal**
 
-To find the variance of a lognormal random variable $X$, we use
-$\text{Var}(X)=E(X^2)-E(X)^2$ and calculate the two parts separately.
-$E(X)^2$ comes from squaring last week's formula $E(X)=e^{\mu+\frac{\sigma^2}{2}}$.
-For $E(X^2)$, if $X=e^Y$ with $Y\sim N(\mu,\sigma^2)$, then $X^2=e^{2Y}$ is
-also lognormal, with parameters $2\mu$ and $4\sigma^2$, so we can
-substitute these into last week's formula. This gives
+For a lognormal random variable $X$, we use
+$\text{Var}(X)=E(X^2)-E(X)^2$. $E(X)^2$ is last week's formula
+$E(X)=e^{\mu+\frac{\sigma^2}{2}}$ squared. If $X=e^Y$ with
+$Y\sim N(\mu,\sigma^2)$, then $X^2=e^{2Y}$ is also lognormal, with
+parameters $2\mu$ and $4\sigma^2$, so $E(X^2)$ also comes from last week's
+formula. This gives
 
 ```math
 \text{Var}(X)=e^{2\mu+\sigma^2}\left(e^{\sigma^2}-1\right)
@@ -25,48 +25,85 @@ end is
 £1\text{m}\cdot e^{3\%\cdot\frac{1}{12}}\cdot e^{\frac{1}{2}\cdot0.01^2\cdot\left(\frac{1}{12}\right)^2}
 ```
 
-The first part is the naive guess: we just put the expected rate into the
-formula, without thinking about the random variable. The second part is
-called the convexity adjustment. If a bank only uses the naive guess and
-forgets the convexity adjustment, its price is incorrect and too low, so
-others can use it for arbitrage and earn money with no risk. The variance
-of the amount can be found in the same way, but its units are £², so we
-take the square root to get the standard deviation.
+The first part is the naive guess, which just uses the expected rate. The
+second part is called the convexity adjustment. A bank that forgets it
+prices too low, so others can use it for arbitrage. The variance of the
+amount is found in the same way, but its units are £², so we take the
+square root to get the standard deviation.
 
 **Rolling investment**
 
-In a rolling investment, the money is reinvested at one-year intervals,
-for example for 10 years. $R(0,1)$ is the one-year interest rate valid
-today, so it is known now and not random. $R(1,2)$ is valid in one year,
-and so on, up to $R(9,10)$, which is valid in nine years. These are
-unknown, so they are modelled by random variables, with three assumptions:
+In a rolling investment, the money is reinvested every year, for example
+for 10 years. Today's one-year rate $R(0,1)$ is known, but the later rates
+$R(1,2),\dots,R(9,10)$ are unknown, so they are modelled by random
+variables, with three assumptions:
 
 1. $R(1,2),\dots,R(9,10)$ are normal random variables.
 2. They are independent.
 3. They have the same mean and variance.
 
-Assumption 1 is generally fine. Assumption 2 is not realistic, because if
-$R(1,2)$ is high, then later rates are more likely to be high. Assumption 3
-is not realistic either: each later rate includes the changes over more
-years, so it is more uncertain, and the variances should not be equal.
+Assumption 1 is generally fine. Assumption 2 is not realistic, because a
+high $R(1,2)$ makes high later rates more likely. Assumption 3 is not
+realistic either, because later rates are more uncertain.
 
-For example, £1000 in a rolling one-year deposit for 10 years, where the
-rate now is 3% and later rates are $`N(3\%,0.01^2)`$, grows to
+For example, £1000 at 3% now, with later rates $`N(3\%,0.01^2)`$, grows to
 
 ```math
 £1000\cdot e^{3\%}\cdot e^{R(1,2)+\dots+R(9,10)}
 ```
 
-The sum of independent normal random variables is normal, with the means
-added and the variances added, so
-$`R(1,2)+\dots+R(9,10)\sim N(9\times3\%,\,9\times0.01^2)`$. So the amount is
-lognormal, its expected value is
+A sum of independent normal random variables is normal, with the means and
+variances added, so $`R(1,2)+\dots+R(9,10)\sim N(9\times3\%,\,9\times0.01^2)`$.
+So the amount is lognormal, with expected value
 $`£1000\cdot e^{10\times3\%}\cdot e^{\frac{9\times0.01^2}{2}}`$, the naive
-answer times a convexity adjustment, and we can use standardisation to
-calculate probabilities. For example, the probability that we get at least
-£1400 is about 11.2%. These techniques allow us to calculate the
-probability that profit and loss are beyond certain levels, which is used
-in market risk, for example Value at Risk (VaR).
+answer times a convexity adjustment, and by standardisation the probability
+of at least £1400 is about 11.2%. This is used in market risk, for example
+Value at Risk (VaR).
+
+**Variable income**
+
+Variable income assets, such as stocks, stock indices (FTSE 100), foreign
+exchange rates (EURUSD) and commodities (gold, oil), do not pay a fixed
+amount. They are easier to model than interest rates, because only one
+number, the price, is moving, while for interest rates the whole yield
+curve moves. We write $S_t$ for the price at time $t$. Modelling $S_t$ for
+all $t$ (a continuous-time stochastic process) is hard, so we use discrete
+time steps and look at only one or two times.
+
+**Forward contracts**
+
+An airline needs oil in three months' time and is afraid that the oil price
+will go up. This is market risk, so it asks a bank for a fixed price. A
+contract to buy $N$ shares of an asset at time $T$ for a price $K$ agreed
+today is called a forward contract. It is similar to an FRA, but it fixes
+a price instead of an interest rate. If the bank does nothing, it has a
+naked position. To hedge, at $t=0$ the bank buys $N$ shares at the current
+price $S_0$, funded by a loan of $NS_0$ to be repaid at time $T$. At time
+$T$ it hands the shares to the customer, who pays $NK$, and it owes
+$NS_0/D(T)$ on the loan. The net position is $NK-NS_0/D(T)$, which is zero
+if
+
+```math
+K=\frac{S_0}{D(T)}
+```
+
+Then there is no risk, and this $K$ is called the fair forward price. The
+value of the forward is zero on the day it is agreed. At expiry, its payoff
+(its value on that day) is $S_T-K$ per share: the buyer gains if $S_T>K$,
+because it pays less than the asset is worth, and loses if $S_T<K$, for
+example if the oil price falls, because it still has to pay $K$.
+
+**Options**
+
+A forward has both upside and downside, and its initial cost is zero. An
+option is a contract to buy or sell an asset at price $K$ at time $T$, but
+optionally. If the price is not good for the holder, it does not use the
+option, so the payoff is always at least zero. So an option has no downside
+and has a positive value. If it were free, this would be arbitrage, so the
+seller charges a price for it, called the premium, like an insurance fee.
+A call option is an option to buy, and a put option is an option to sell.
+A European option can only be used at time $T$, while an American option
+can be used at any time up to $T$.
 
 ## My example
 
