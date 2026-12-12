@@ -95,8 +95,41 @@ completion of the square.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+A company will receive £2m in 3 months ($t_1=0.25$) and needs it in 9
+months ($t_2=0.75$). It is afraid that interest rates will fall, so it
+signs an FRA with a bank to fix the deposit rate from $t_1$ to $t_2$. Today
+the discount factors are $D(0.25)=0.99$ and $D(0.75)=0.97$.
+
+**Step 1: the bank's hedge.** At $t=0$, the bank gets a loan of
+
+```math
+£2\text{m}\times D(0.25)=£2\text{m}\times0.99=£1.98\text{m}
+```
+
+At $t_1$, the customer pays the £2m it receives to the bank, and the bank
+uses this money to repay the loan. The £1.98m is placed in a deposit until
+$t_2$, where it grows to
+
+```math
+£2\text{m}\times\frac{0.99}{0.97}=£2{,}041{,}237
+```
+
+**Step 2: the forward rate.**
+
+```math
+f_{0.25,0.75}=\frac{1}{0.75-0.25}\left(\frac{0.99}{0.97}-1\right)=2\times0.020619\approx4.12\%
+```
+
+Check: the customer's £2m at this rate for half a year grows to
+$`£2\text{m}\times(1+0.5f_{0.25,0.75})=£2{,}041{,}237`$, the same as the
+bank's deposit.
+
+**Step 3: why there is no risk.** The amount of the loan is fixed today
+using $D(0.25)$, and the deposit rate is fixed today using
+$\frac{D(0.25)}{D(0.75)}$. So every amount is fixed today. At $t_2$ the
+deposit is exactly the money paid to the customer, so the bank's net
+position is zero. Whether interest rates go up or down, it does not affect
+the bank.
 
 ## Solved exercises
 
