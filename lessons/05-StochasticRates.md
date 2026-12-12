@@ -164,6 +164,39 @@ E(e^R)=0.3\times e^{3\%}+0.7\times e^{3.5\%}=1.034070
 $`E(e^R)\geq e^{E(R)}`$, and here $E(e^R)$ is larger. The difference is
 very small, because the two values of $R$ are close to each other.
 
+### Exercise 5.4 (from Exercise Sheet 5)
+
+**Question.** The interest rate for a one-year deposit in one year's time
+is a random variable $R$. You invest an amount $P$ of £1,000.
+
+(a) Suppose $R$ is the effective rate, so the deposit grows to $(1+R)P$,
+and $`1+R\sim\text{LogNormal}(0.03,0.01^2)`$. What is the amount at the end
+of the term, and what is its expected value?
+
+(b) Suppose instead $R$ is the continuously compounded rate, so the deposit
+grows to $e^RP$, and $`R\sim N(0.03,0.01^2)`$. What is the amount at the end
+of the term, and what is its expected value?
+
+**Solution.**
+
+(a) The amount is $`£1{,}000\,(1+R)`$. It is not a fixed number, because
+$R$ is random, so it is a random variable. $1+R$ is lognormal, so the amount
+is also lognormal, and we can only describe its distribution, for example
+its expectation. Using $`E(Y)=e^{\mu+\frac{\sigma^2}{2}}`$ with $\mu=0.03$
+and $`\sigma^2=0.01^2`$:
+
+```math
+E(\text{amount})=£1{,}000\times e^{0.03+\frac{0.01^2}{2}}=£1{,}000\times e^{0.03005}=£1{,}030.51
+```
+
+(b) The amount is $`£1{,}000\,e^R`$. $R$ is normal, so $e^R$ is
+$`\text{LogNormal}(0.03,0.01^2)`$, and the same formula gives
+$`E(\text{amount})=£1{,}030.51`$.
+
+The two answers are the same, because in both cases the deposit is
+multiplied by a growth factor with the same distribution,
+$`\text{LogNormal}(0.03,0.01^2)`$.
+
 ## Spreadsheet
 
 [05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx): what it
