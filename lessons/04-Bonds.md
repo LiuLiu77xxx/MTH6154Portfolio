@@ -105,8 +105,43 @@ customer.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+A 3-year bond has face value £1,000, annual coupons at rate 5%, and is
+redeemable at par. Its market price today is £950. I want to find its bond
+yield $y$, using yearly compounding.
+
+**Step 1: cash flows.** Each coupon is $`5\%\times £1{,}000=£50`$, so the
+cash flows at the end of years 1, 2 and 3 are
+
+```math
+(£50,\ £50,\ £1{,}050)
+```
+
+**Step 2: the equation.** With $\beta=\frac{1}{1+y}$, the bond yield solves
+
+```math
+950=50\beta+50\beta^2+1050\beta^3
+```
+
+This is a cubic in $\beta$, so I solve it by trial and error: if the
+calculated price is higher than £950, $y$ is too small, and if it is lower,
+$y$ is too large.
+
+**Step 3: trial and error.**
+
+| Guess for $y$ | Calculated price (£) | Next step |
+|---|---|---|
+| 5% | 1,000.00 | too high, increase $y$ |
+| 6% | 973.27 | too high, increase $y$ |
+| 7% | 947.51 | too low, decrease $y$ |
+| 6.9% | 950.05 | within £1, stop |
+
+So the bond yield is about 6.9%.
+
+**Step 4: what this shows.** At 5% the price is exactly the face value, so
+a bond sold at par has a yield equal to its coupon rate. Here the price is
+below par, so the yield is higher than the coupon rate: as well as the £50
+coupons, I pay only £950 but get back £1,000 at the end, an extra gain of
+£50.
 
 ## Solved exercises
 
