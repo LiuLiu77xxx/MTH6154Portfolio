@@ -197,6 +197,67 @@ The two answers are the same, because in both cases the deposit is
 multiplied by a growth factor with the same distribution,
 $`\text{LogNormal}(0.03,0.01^2)`$.
 
+### Exercise 5.6 (from Exercise Sheet 5)
+
+**Question.** You deposit £100 in a bank account for 10 years. The annual
+interest rates $R_i$ (from $t=i-1$ to $t=i$) are modelled as i.i.d. random
+variables.
+
+(a) Why do we assume that the interest rates are i.i.d.? Is this realistic?
+
+(b) Suppose $R_i$ is the continuously compounded rate, with
+$`R_i\sim N(0.057,\,0.0008)`$. Calculate the mean of the amount after 10
+years. Where do you need independence?
+
+(c) Find the probability that the amount will be greater than 110% of its
+mean.
+
+(d), (e) Repeat (b) and (c) if instead $R_i$ is the effective rate, with
+$`1+R_i\sim\text{LogNormal}(0.057,\,0.0008)`$.
+
+**Solution.**
+
+(a) It makes the calculation easier. It is not realistic: a high rate in
+the early years makes high rates in later years more likely, so the rates
+are not independent. Also, later rates are more uncertain, so they should
+not have the same variance.
+
+(b) After 10 years the amount is
+
+```math
+£100\times e^{R_1}\times\dots\times e^{R_{10}}=£100\times e^{W},\qquad W=R_1+\dots+R_{10}
+```
+
+A sum of independent normal random variables is normal, and for 10 years
+we multiply the mean and the variance by 10, so $`W\sim N(0.57,\,0.008)`$.
+Independence is needed here, to add the variances. So $e^W$ is lognormal,
+and
+
+```math
+E(\text{amount})=£100\times e^{0.57+\frac{0.008}{2}}=£100\times e^{0.574}=£177.54
+```
+
+(c) The amount is greater than 110% of its mean when
+
+```math
+£100\times e^{W}>1.1\times £100\times e^{0.574}\iff W>0.574+\ln(1.1)=0.669310
+```
+
+Standardising with $`Z=\frac{W-0.57}{\sqrt{0.008}}`$:
+
+```math
+P(W>0.669310)=P\left(Z>\frac{0.669310-0.57}{0.089443}\right)=P(Z>1.1103)=0.1334
+```
+
+so the probability is about 13.3%.
+
+(d), (e) The answers are the same, £177.54 and about 13.3%. In (b) every
+year the money is multiplied by $e^{R_i}$, which is
+$`\text{LogNormal}(0.057,\,0.0008)`$, and in (d) it is multiplied by
+$1+R_i$, which is also $`\text{LogNormal}(0.057,\,0.0008)`$. So every year's
+growth factor has the same distribution, the 10-year growth factor has the
+same distribution, and the expectation and probability do not change.
+
 ## Spreadsheet
 
 [05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx): what it
