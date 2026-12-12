@@ -133,9 +133,36 @@ the bank.
 
 ## Solved exercises
 
-### Exercise 5.x (from Exercise Sheet 5)
+### Exercise 5.2 (from Exercise Sheet 5)
 
-Question, then your solution.
+**Question.** The interest rate for a one-year deposit is a random variable
+$R$, equal to 3% with probability 0.3 and 3.5% with probability 0.7. It is
+continuously compounded, so over one year a deposit grows by the factor
+$e^R$.
+
+(a) Find the expected rate $E(R)$.
+
+(b) Find $e^{E(R)}$, the growth factor using the expected rate.
+
+(c) Find $E(e^R)$, the expected growth factor.
+
+(d) Should $E(e^R)$ be the same as $e^{E(R)}$?
+
+**Solution.**
+
+(a) $`E(R)=0.3\times3\%+0.7\times3.5\%=3.35\%`$.
+
+(b) $`e^{E(R)}=e^{0.3\times3\%+0.7\times3.5\%}=e^{0.0335}=1.034067`$.
+
+(c) Each growth factor is multiplied by its probability:
+
+```math
+E(e^R)=0.3\times e^{3\%}+0.7\times e^{3.5\%}=1.034070
+```
+
+(d) No. $e^x$ is a convex function, so by Jensen's inequality
+$`E(e^R)\geq e^{E(R)}`$, and here $E(e^R)$ is larger. The difference is
+very small, because the two values of $R$ are close to each other.
 
 ## Spreadsheet
 
