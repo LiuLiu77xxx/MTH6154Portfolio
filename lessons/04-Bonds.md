@@ -235,14 +235,12 @@ $`f_{4,5}`$ are 5% and 4.9% respectively. Calculate:
 (c) The present value of a cash-flow stream consisting of two payments of
 £100 after 3 and 4 years, respectively.
 
-**Solution.** All rates are annual. LIBOR rates are simple interest rates,
-while spot and forward rates are compounded yearly. The main rule is that
-two ways of saving money over the same period must give the same result,
-otherwise there is an arbitrage.
+**Solution.** LIBOR rates are simple interest, so first we change them into
+spot rates.
 
-(a) For one year, simple and compound interest give the same result, so
-$`s_1=3.5\%`$. For $T$ years, saving at the spot rate $s_T$ must give the same
-amount as saving at the LIBOR rate $r_T$, so $`(1+s_T)^T=1+T\,r_T`$. This gives
+(a) For one year, simple and compound interest are the same, so
+$`s_1=3.5\%`$. For $T$ years, $`(1+s_T)^T=1+T\,r_T`$, where $r_T$ is the
+LIBOR rate:
 
 ```math
 (1+s_2)^2=1+2\times0.04=1.08,\qquad s_2=\sqrt{1.08}-1\approx3.92\%
@@ -252,9 +250,8 @@ amount as saving at the LIBOR rate $r_T$, so $`(1+s_T)^T=1+T\,r_T`$. This gives
 (1+s_3)^3=1+3\times0.047=1.141,\qquad s_3=1.141^{1/3}-1\approx4.49\%
 ```
 
-From year 3 to year 5, we can save for two years at $`f_{3,5}`$, or for one
-year at $`f_{3,4}`$ and then one year at $`f_{4,5}`$. These must give the
-same amount, so
+From year 3 to year 5, saving two years at $`f_{3,5}`$ must give the same
+as one year at $`f_{3,4}`$ and then one year at $`f_{4,5}`$:
 
 ```math
 (1+f_{3,5})^2=(1+f_{3,4})(1+f_{4,5})\implies 1+f_{3,4}=\frac{1.05^2}{1.049}=1.05100
@@ -262,9 +259,8 @@ same amount, so
 
 so $`f_{3,4}\approx5.10\%`$.
 
-(b) Saving from year 0 to year 4 at $s_4$ must give the same amount as
-saving from year 0 to year 3 at $s_3$ and then from year 3 to year 4 at
-$`f_{3,4}`$:
+(b) Saving from year 0 to year 4 is the same as from year 0 to year 3, and
+then from year 3 to year 4:
 
 ```math
 (1+s_4)^4=(1+s_3)^3(1+f_{3,4})=1.141\times1.05100=1.19919
@@ -272,8 +268,8 @@ $`f_{3,4}`$:
 
 so $`s_4=1.19919^{1/4}-1\approx4.65\%`$.
 
-(c) Each payment is discounted with the spot rate for its own time, because
-$s_3$ is the rate up to year 3 and $s_4$ is the rate up to year 4:
+(c) Each payment uses the spot rate for its own year, because $s_3$ covers
+up to year 3 and $s_4$ up to year 4:
 
 ```math
 \text{PV}=\frac{£100}{(1+s_3)^3}+\frac{£100}{(1+s_4)^4}=\frac{£100}{1.141}+\frac{£100}{1.19919}=£87.64+£83.39=£171.03
