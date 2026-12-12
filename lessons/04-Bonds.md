@@ -301,5 +301,8 @@ P=£10{,}000\times0.95+£10{,}000\times0.92+£10{,}000\times0.86+£10{,}000\time
 
 ## Spreadsheet
 
-[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx): what it
-does, which cells to change and what to look at.
+[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx) lets you find a bond’s yield by trial and error. It starts with the three-year bond in **My example**.
+
+Change the bond details in B5:B8 and try a yield in B11. B27:B29 show the calculated price, the gap from the market price and what to try next. If the price is too high, raise the yield. If it’s too low, lower it.
+
+For the example, try 6.9%. The price comes out at £950.05, just 5p above the market price. You can check your guess against the yield that Excel calculates in B30.
