@@ -260,5 +260,8 @@ same distribution, and the expectation and probability do not change.
 
 ## Spreadsheet
 
-[05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx): what it
-does, which cells to change and what to look at.
+[05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx) shows how a deposit grows when interest rates vary. It compares the amount you get using the average rate with the expected amount under random rates.
+
+Change B5:B9 to set the starting amount, mean rate, rate variance, number of years and target. For example, enter 1.10 in B9 for a target of 110% of the expected amount.
+
+Compare the two amounts in B17:B18. B22 shows the target in pounds, and B25 shows the chance of beating it. The starting values come from Exercise 5.6.
