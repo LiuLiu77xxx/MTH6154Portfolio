@@ -203,6 +203,62 @@ can be negative.
 
 ![Payoff of the forward to sell 2 shares at 80](../images/06-forward.png)
 
+### Exercise 6.5 (from Exercise Sheet 6)
+
+**Question.** The continuously compounded euro rate is $`r_{\text{€}}`$ and the
+sterling rate is $`r_{\text{£}}`$. Company X is based in the UK and will buy goods
+worth €10m from Europe in six months' time ($T=0.5$). EURGBP, written $S_t$,
+is the value in pounds of one euro.
+
+(a) What worries the company: that EURGBP increases or decreases?
+
+(b) The company asks a bank for a forward to buy €10m at time $T$. At
+$t=0$, what should the bank do, how does it fund this, and what is its net
+position?
+
+(c) What is the bank's position at time $T$?
+
+(d) What should the bank charge to break even with no risk, and what is the
+forward rate $F_T$?
+
+**Solution.**
+
+(a) The company has pounds and must change them into euros. It is worried
+that EURGBP increases, because then each euro costs more pounds.
+
+(b) The bank must hand the company €10m at time $T$, so today it buys $x$
+euros and puts them in a euro deposit, where $`€10\text{m}=x\,e^{r_{\text{€}}T}`$:
+
+```math
+x=€10\text{m}\times e^{-r_{\text{€}}T}
+```
+
+To pay for them it borrows, in pounds,
+
+```math
+£\,S_0\times e^{-r_{\text{€}}T}\times10\text{m}
+```
+
+So at $t=0$ the bank has the euro deposit and owes the pound loan.
+
+(c) At time $T$ the euro deposit has grown to exactly €10m, which the bank
+hands to the company. The pound loan, with interest at $`r_{\text{£}}`$, is
+
+```math
+£\,S_0\times e^{-r_{\text{€}}T}\times e^{r_{\text{£}}T}\times10\text{m}
+```
+
+(d) The bank charges the company exactly this amount, so its net position
+is zero and there is no risk. Per euro, the forward rate is
+
+```math
+F_T=S_0\,e^{(r_{\text{£}}-r_{\text{€}})T}
+```
+
+Compared with $K=\frac{S_0}{D(T)}=S_0\,e^{r_{\text{£}}T}$ for a share, there is an
+extra factor $`e^{-r_{\text{€}}T}`$, because euros earn interest, so the bank buys
+fewer euros today.
+
 ## Spreadsheet
 
 [06-EquitiesAndDerivatives.xlsx](../spreadsheets/06-EquitiesAndDerivatives.xlsx):
