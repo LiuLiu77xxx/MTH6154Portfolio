@@ -83,7 +83,7 @@ zero. The amount of cash in the deposit above is lognormal, so its
 expected value is the expectation of a lognormal random variable.
 
 We cannot simply say $E(e^X)=e^{E(X)}=e^{\mu}$, because in general
-$E(g(X))\neq g(E(X))$. In fact, by Jensen's theorem, $E(g(X))>g(E(X))$ for
+$E(g(X))\neq g(E(X))$. In fact, by Jensen's theorem, $E(g(X))\geq g(E(X))$ for
 a convex function $g$, so $E(e^X)>e^{\mu}$. The correct result is
 
 ```math
