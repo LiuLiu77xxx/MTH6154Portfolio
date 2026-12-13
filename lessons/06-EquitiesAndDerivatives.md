@@ -107,8 +107,50 @@ can be used at any time up to $T$.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+I will deposit £500,000 for 3 months ($`\Delta T=0.25`$ years). The interest
+rate is continuously compounded and $`R\sim N(4\%,\,0.02^2)`$, so the amount at
+the end is
+
+```math
+£500{,}000\times e^{R\times0.25}
+```
+
+**Step 1: the exponent.** A normal random variable times a constant is
+still normal, with the mean times the constant and the variance times its
+square, so
+
+```math
+R\times0.25\sim N\left(4\%\times0.25,\ 0.02^2\times0.25^2\right)=N(0.01,\ 0.000025)
+```
+
+**Step 2: expected amount.** As in the summary, it is the naive guess times
+the convexity adjustment:
+
+```math
+E(\text{amount})=£500{,}000\times e^{4\%\times\frac{3}{12}}\times e^{\frac{1}{2}\cdot0.02^2\cdot\left(\frac{3}{12}\right)^2}=£505{,}025.08\times1.0000125=£505{,}031.40
+```
+
+The convexity adjustment adds £6.31.
+
+**Step 3: variance.** Using $`\text{Var}(X)=e^{2\mu+\sigma^2}\left(e^{\sigma^2}-1\right)`$
+with $\mu=0.01$ and $`\sigma^2=0.000025`$, and multiplying by $`500{,}000^2`$,
+because when a random variable is multiplied by a constant $c$, its
+variance is multiplied by $c^2$:
+
+```math
+\text{Var}(\text{amount})=500{,}000^2\times e^{0.020025}\times\left(e^{0.000025}-1\right)\approx6{,}376{,}497\ £^2
+```
+
+**Step 4: standard deviation.** The unit of the variance is £², which we
+cannot understand directly, so we take the square root and the unit
+changes back to pounds:
+
+```math
+\text{standard deviation}=\sqrt{6{,}376{,}497}\approx£2{,}525
+```
+
+So the amount after 3 months is usually about £2,525 above or below the
+expected £505,031.
 
 ## Solved exercises
 
