@@ -16,5 +16,11 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
-my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
+I discussed concepts with AI to clear up misunderstandings. When I still
+couldn't follow a published solution, I asked AI to explain it step by step.
+
+I wrote my first drafts in my own words. I then used AI to correct grammar
+and word choices and to shorten explanations that were too long.
+
+I also used AI to check my Markdown and LaTeX formatting and to review my
+completed spreadsheets against the coursework requirements.
