@@ -261,5 +261,8 @@ fewer euros today.
 
 ## Spreadsheet
 
-[06-EquitiesAndDerivatives.xlsx](../spreadsheets/06-EquitiesAndDerivatives.xlsx):
-what it does, which cells to change and what to look at.
+[06-EquitiesAndDerivatives.xlsx](../spreadsheets/06-EquitiesAndDerivatives.xlsx) shows the payoffs at expiry for the call, put and short forward in Exercise 6.2.
+
+Change the strike or forward prices in B6:B8 and the number of shares in C6:C8. Use B10 to set the gap between share prices in the table. Enter a share price from column A in B13 to check the payoffs at that price.
+
+B15:B17 show the three payoffs, and C15:C17 tell you if they match the table. Look at A21:D51 and the charts to see how the payoffs change with the share price.
