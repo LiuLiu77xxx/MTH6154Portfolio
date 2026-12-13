@@ -154,9 +154,54 @@ expected £505,031.
 
 ## Solved exercises
 
-### Exercise 6.x (from Exercise Sheet 6)
+### Exercise 6.2 (from Exercise Sheet 6)
 
-Question, then your solution.
+**Question.** Plot the payoff function, in terms of the share price at
+expiry $S_T$, of:
+
+(a) A European call option with strike £40 to purchase 3 shares.
+
+(b) A European put option with strike £100 to sell 2 shares.
+
+(c) A forward contract to sell 2 shares at the current forward price
+$F_T=80$.
+
+**Solution.** An option is only used when it is good for the holder, so its
+graph turns at the strike price $K$.
+
+(a) If $S_T>40$, I use the option and the payoff is $3(S_T-40)$. If
+$S_T<40$, I do not use it, because an option cannot make me lose money, so
+the payoff is 0:
+
+```math
+V=3\max(S_T-40,\,0)
+```
+
+The graph is flat at 0 and turns upwards at $S_T=40$.
+
+![Payoff of the European call with strike 40 on 3 shares](../images/06-call.png)
+
+(b) If $S_T<100$, the payoff is $2(100-S_T)$. If $S_T>100$, I can sell at a
+higher price in the market, so I do not sell at 100 and the payoff is 0:
+
+```math
+V=2\max(100-S_T,\,0)
+```
+
+The graph goes down to 0 at $S_T=100$ and is flat after that.
+
+![Payoff of the European put with strike 100 on 2 shares](../images/06-put.png)
+
+(c) A forward is not optional: I always sell at 80, whatever $S_T$ is, so
+
+```math
+V=2(80-S_T)
+```
+
+This is a straight line going down, through 0 at $S_T=80$, and the payoff
+can be negative.
+
+![Payoff of the forward to sell 2 shares at 80](../images/06-forward.png)
 
 ## Spreadsheet
 
